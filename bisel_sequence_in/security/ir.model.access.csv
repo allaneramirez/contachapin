@@ -1,5 +1,0 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_sequence_purchase_order_user,sequence_purchase_order_user,model_sequence_purchase_order,base.group_user,1,1,1,1
-access_sequence_mrp_production_user,sequence_mrp_production_user,model_sequence_mrp_production,base.group_user,1,1,1,1
-access_template_sequence_purchase_order_user,template_sequence_purchase_order_user,model_template_sequence_purchase_order,base.group_user,1,1,1,1
-access_template_sequence_mrp_production_user,template_sequence_mrp_production_user,model_template_sequence_mrp_production,base.group_user,1,1,1,1

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<odoo>
-    <record id="group_disable_quick_create_partner" model="res.groups">
-        <field name="name">Disable Quick Create Partner</field>
-        <field name="category_id" ref="base.module_category_hidden"/>
-        <field name="comment">Disale Quick Create Partner in sale,purchase,invoice</field>
-    </record>
-    
-</odoo>

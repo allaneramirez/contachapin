@@ -1,6 +1,0 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_payment_extended.config_estado_servico,camara.comercio.config.estado.servicio,payment_extended.model_payment_extended.config_estado,payment_extended.group_payment_extended.servicio_cliente,1,1,1,1
-access_payment_extended.config_estado_usuario,camara.comercio.config.estado.usuario,payment_extended.model_payment_extended.config_estado,base.group_user,1,0,0,0
-access_payment_extended.config_estado_admin,camara.comercio.config.estado.admin,payment_extended.model_payment_extended.config_estado,base.group_system,1,1,1,1
-access_payment_extended.config_miembro_admin,camara.comercio.config.miembro.admin,payment_extended.model_payment_extended.config_miembros,base.group_system,1,1,1,1
-access_payment_extended.config_miembro_user,camara.comercio.config.miembro.user,payment_extended.model_payment_extended.config_miembros,base.group_user,1,0,0,0
