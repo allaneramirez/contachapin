@@ -1,0 +1,312 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* bisel_invoice_target_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-03-12 22:52+0000\n"
+"PO-Revision-Date: 2023-03-12 16:56-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_GT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.2.2\n"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields.selection,name:bisel_invoice_target_report.selection__wizard_stock_history__date_option__yearly
+msgid "Anual"
+msgstr ""
+
+#. module: bisel_invoice_target_report
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.wizard_stock_history_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__create_uid
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__create_uid
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__create_uid
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__create_uid
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__create_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__create_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__create_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__create_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__create_date
+msgid "Created on"
+msgstr "Creado en"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__daily_date
+msgid "Daily Date"
+msgstr "Fecha del Día"
+
+#. module: bisel_invoice_target_report
+#: model:ir.actions.act_window,name:bisel_invoice_target_report.action_daily_invoice_target
+#: model:ir.ui.menu,name:bisel_invoice_target_report.menu_daily_invoice_target
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.view_daily_invoice_target_form
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.view_daily_invoice_target_tree
+msgid "Daily Invoice Target"
+msgstr "Meta de facturación diaria"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model,name:bisel_invoice_target_report.model_daily_invoice_target
+msgid "Daily invoice target"
+msgstr "Meta de facturación diaria"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__daily_invoice_id
+msgid "Date"
+msgstr "Fecha"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__date_option
+msgid "Date Option"
+msgstr "Opción de Fecha"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields.selection,name:bisel_invoice_target_report.selection__wizard_stock_history__date_option__daily
+msgid "Diario"
+msgstr ""
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_account_move__display_name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__display_name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__display_name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_report_bisel_invoice_target_report_stock_report_xls__display_name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__display_name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__display_name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__end_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__end_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__end_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__end_date
+msgid "End Date"
+msgstr "Fecha final"
+
+#. module: bisel_invoice_target_report
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.wizard_stock_history_form
+msgid "Export to Excel"
+msgstr "Exportar a Excel"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_account_bank_statement_line__period_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_account_move__period_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_account_payment__period_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__yerly_invoice_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__fiscal_year_id
+msgid "Fiscal Year"
+msgstr "Año Fiscal"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_account_move__id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_report_bisel_invoice_target_report_stock_report_xls__id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__id
+msgid "ID"
+msgstr ""
+
+#. module: bisel_invoice_target_report
+#: model:ir.actions.report,name:bisel_invoice_target_report.stock_xlsx
+msgid "Invoice Target"
+msgstr "Meta de facturación"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__invoice_target_amount
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__invoice_target_amount
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__invoice_target_amount
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__invoice_target_amount
+msgid "Invoice Target Amount"
+msgstr "Importe de la meta de facturación"
+
+#. module: bisel_invoice_target_report
+#: model:ir.actions.act_window,name:bisel_invoice_target_report.wizard_act_inv_target
+msgid "Invoice Target Report"
+msgstr "Reporte de Metas y Facturación"
+
+#. module: bisel_invoice_target_report
+#: model:ir.ui.menu,name:bisel_invoice_target_report.inv_export_excel_account
+msgid "Invoice and target Report"
+msgstr "Reporte de Metas y Facturación"
+
+#. module: bisel_invoice_target_report
+#: model:ir.ui.menu,name:bisel_invoice_target_report.inv_export_excel
+#: model:ir.ui.menu,name:bisel_invoice_target_report.inv_export_excel_sales
+msgid "Invoice and target Report "
+msgstr "Reporte de Metas y Facturación "
+
+#. module: bisel_invoice_target_report
+#: model:ir.model,name:bisel_invoice_target_report.model_account_move
+msgid "Journal Entry"
+msgstr "Asiento contable"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__journal_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__journal_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__journal_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__journal_ids
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__journal_id
+msgid "Journal's"
+msgstr "Diarios"
+
+#. module: bisel_invoice_target_report
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.wizard_stock_history_form
+msgid "Journals"
+msgstr "Diario"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_account_move____last_update
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target____last_update
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target____last_update
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_report_bisel_invoice_target_report_stock_report_xls____last_update
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target____last_update
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history____last_update
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target____last_update
+msgid "Last Modified on"
+msgstr "Última modificación el"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__write_uid
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__write_uid
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__write_uid
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__write_uid
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__write_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__write_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__write_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__write_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields.selection,name:bisel_invoice_target_report.selection__wizard_stock_history__date_option__monthly
+msgid "Mensual"
+msgstr ""
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__monthly_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__monthly_invoice_id
+msgid "Monthly"
+msgstr "Mensual"
+
+#. module: bisel_invoice_target_report
+#: model:ir.ui.menu,name:bisel_invoice_target_report.menu_monthly_invoice_target
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.view_monthly_invoice_target_form
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.view_monthly_invoice_target_tree
+msgid "Monthly Invoice Target"
+msgstr "Meta de facturación mensual"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model,name:bisel_invoice_target_report.model_monthly_invoice_target
+msgid "Monthly invoice target"
+msgstr "Meta de facturación mensual"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_daily_invoice_target__name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__name
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__sales_persons_ids
+msgid "Sales Person"
+msgstr "Vendedor"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields.selection,name:bisel_invoice_target_report.selection__wizard_stock_history__date_option__weekly
+msgid "Semanal"
+msgstr ""
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_monthly_invoice_target__start_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__start_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__start_date
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_yearly_invoice_target__start_date
+msgid "Start Date"
+msgstr "Fecha de inicio"
+
+#. module: bisel_invoice_target_report
+#: model:ir.ui.menu,name:bisel_invoice_target_report.menu_child_target
+msgid "Target"
+msgstr "Meta"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model,name:bisel_invoice_target_report.model_wizard_stock_history
+msgid "Target Invoice Report"
+msgstr "Reporte de facturación y metas"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_weekly_invoice_target__weekly_id
+#: model:ir.model.fields,field_description:bisel_invoice_target_report.field_wizard_stock_history__weekly_invoice_id
+msgid "Weekly"
+msgstr "Semanal"
+
+#. module: bisel_invoice_target_report
+#: model:ir.actions.act_window,name:bisel_invoice_target_report.action_weekly_invoice_target
+#: model:ir.ui.menu,name:bisel_invoice_target_report.menu_weekly_invoice_target
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.view_weekly_invoice_target_form
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.view_weekly_invoice_target_tree
+msgid "Weekly Invoice Target"
+msgstr "Meta de facturación semanal"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model,name:bisel_invoice_target_report.model_weekly_invoice_target
+msgid "Weekly invoice target"
+msgstr "Meta de facturación semanal"
+
+#. module: bisel_invoice_target_report
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.wizard_stock_history_form
+msgid "Wizard"
+msgstr "Asistente"
+
+#. module: bisel_invoice_target_report
+#: model:ir.actions.act_window,name:bisel_invoice_target_report.action_yearly_invoice_target
+#: model:ir.ui.menu,name:bisel_invoice_target_report.menu_yearly_invoice_target
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.view_yearly_invoice_target_form
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.view_yearly_invoice_target_tree
+msgid "Yearly Invoice Target"
+msgstr "Meta de facturación anual"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model,name:bisel_invoice_target_report.model_yearly_invoice_target
+msgid "Yearly invoice target"
+msgstr "Meta de facturación anual"
+
+#. module: bisel_invoice_target_report
+#: model:ir.actions.act_window,name:bisel_invoice_target_report.action_monthly_invoice_target
+msgid "monthly Invoice Target"
+msgstr "Meta de facturación mensual"
+
+#. module: bisel_invoice_target_report
+#: model_terms:ir.ui.view,arch_db:bisel_invoice_target_report.wizard_stock_history_form
+msgid "or"
+msgstr "o"
+
+#. module: bisel_invoice_target_report
+#: model:ir.model,name:bisel_invoice_target_report.model_report_bisel_invoice_target_report_stock_report_xls
+msgid "report.bisel_invoice_target_report.stock_report_xls"
+msgstr ""

@@ -1,0 +1,26 @@
+About
+============
+Do you want to display invoice and payment details in the sales order? This module allows viewing invoices and payment details in the sales order. You can quickly on a single click view all invoices/payments related to the sale order of the customer. You can also easily see the paid/unpaid status of the invoice. cheers!
+
+User Guide
+============
+Blog: https://www.softhealer.com/blog/odoo-2/post/quick-sale-accounting-informations-422
+
+Installation
+============
+1) Copy module files to addon folder.
+2) Restart odoo service (sudo service odoo-server restart).
+3) Go to your odoo instance and open apps (make sure to activate debug mode).
+4) click on update app list.
+5) search module name and hit install button.
+
+Any Problem with module?
+=====================================
+Please create your ticket here https://softhealer.com/support
+
+Softhealer Technologies Doubt/Inquiry/Sales/Customization Team
+=====================================
+Skype: live:softhealertechnologies
+What's app: +917984575681
+E-Mail: support@softhealer.com
+Website: https://softhealer.com

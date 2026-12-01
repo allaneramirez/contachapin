@@ -1,0 +1,1074 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_gt_extra
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 13.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-03-05 06:57+0000\n"
+"PO-Revision-Date: 2021-03-05 01:08-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"Language: es_GT\n"
+"X-Generator: Poedit 2.4.2\n"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+msgid "<b>ACTIVO</b>"
+msgstr "<b>ACTIVO</b>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+msgid "<b>CAPITAL</b>"
+msgstr "<b>CAPITAL</b>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+msgid "<b>PASIVO</b>"
+msgstr "<b>PASIVO</b>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+msgid "<b>Total activo</b>"
+msgstr "<b>Total activo</b>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+msgid "<b>Total capital</b>"
+msgstr "<b>Total capital</b>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+msgid "<b>Total pasivo</b>"
+msgstr "<b>Total pasivo</b>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+msgid "<b>Totales</b>"
+msgstr "<b>Totales</b>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+msgid ""
+"<br/>\n"
+"                            <strong>Cuenta:</strong>"
+msgstr ""
+"<br/>\n"
+"                            <strong>Cuenta:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid ""
+"<br/>\n"
+"                            <strong>Domicilio fiscal:</strong>"
+msgstr ""
+"<br/>\n"
+"                            <strong>Domicilio fiscal:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+msgid ""
+"<br/>\n"
+"                            <strong>NIT:</strong>"
+msgstr ""
+"<br/>\n"
+"                            <strong>NIT:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid ""
+"<br/>\n"
+"                            <strong>Nombre comercial:</strong>"
+msgstr ""
+"<br/>\n"
+"                            <strong>Nombre comercial:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid ""
+"<br/>\n"
+"                            <strong>Registro del:</strong>"
+msgstr ""
+"<br/>\n"
+"                            <strong>Registro del:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid ""
+"<strong style=\"font-size:16px;\">  LIBRO DE COMPRAS Y SERVICIOS  </"
+"strong> <br/>\n"
+"                            <strong>NIT:</strong>"
+msgstr ""
+"<strong style=\"font-size:16px;\">  LIBRO DE COMPRAS Y SERVICIOS  </"
+"strong> <br/>\n"
+"                            <strong>NIT:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid ""
+"<strong style=\"font-size:16px;\">  LIBRO DE VENTAS Y SERVICIOS  </"
+"strong> <br/>\n"
+"                            <strong>NIT:</strong>"
+msgstr ""
+"<strong style=\"font-size:16px;\">  LIBRO DE VENTAS Y SERVICIOS  </"
+"strong> <br/>\n"
+"                            <strong>NIT:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+msgid "<strong style=\"font-size:16px;\">LIBRO DE BANCO:  </strong>"
+msgstr "<strong style=\"font-size:16px;\">LIBRO DE BANCO:  </strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+msgid "<strong style=\"font-size:16px;\">LIBRO DIARIO:  </strong>"
+msgstr "<strong style=\"font-size:16px;\">LIBRO DIARIO:  </strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+msgid "<strong style=\"font-size:16px;\">LIBRO INVENTARIO:  </strong>"
+msgstr "<strong style=\"font-size:16px;\">LIBRO INVENTARIO:  </strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+msgid "<strong style=\"font-size:16px;\">LIBRO MAYOR:  </strong>"
+msgstr "<strong style=\"font-size:16px;\">LIBRO MAYOR:  </strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid ""
+"<strong>\n"
+"                                    TOTALES\n"
+"                                    </strong>"
+msgstr ""
+"<strong>\n"
+"                                    TOTALES\n"
+"                                    </strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "<strong> al: </strong>"
+msgstr "<strong> al: </strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "<strong>Date:</strong>"
+msgstr "<strong>Fecha:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "<strong>Journal: </strong>"
+msgstr "<strong>Diario: </strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "<strong>Partner:</strong>"
+msgstr "<strong>Empresa:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "<strong>RESUMEN:</strong>"
+msgstr "<strong>RESUMEN:</strong>"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "<strong>Reference:</strong>"
+msgstr "<strong>Referencia:</strong>"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__active
+msgid "Activo"
+msgstr "Activo"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__agrupado_por_dia
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__agrupado_por_dia
+msgid "Agrupado por dia"
+msgstr "Agrupado por dia"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "Analítica"
+msgstr "Analítica"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_payment__anulado
+msgid "Anulado"
+msgstr "Anulado"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.l10n_gt_view_account_payment_form
+msgid "Anular"
+msgstr "Anular"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__archivo
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__archivo
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__archivo
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__archivo
+msgid "Archivo"
+msgstr "Archivo"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+msgid "Balance"
+msgstr "Balance"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_res_partner__cui
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_res_users__cui
+msgid "CUI"
+msgstr "CUI"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,help:l10n_gt_extra.field_account_bank_statement_import_journal_creation__facturas_por_rangos
+#: model:ir.model.fields,help:l10n_gt_extra.field_account_journal__facturas_por_rangos
+#: model:ir.model.fields,help:l10n_gt_extra.field_account_move__diario_facturas_por_rangos
+msgid ""
+"Cada factura realmente es un rango de factura y el rango se ingresa en "
+"Referencia/Descripción"
+msgstr ""
+"Cada factura realmente es un rango de factura y el rango se ingresa en "
+"Referencia/Descripción"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_compras_reporte
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_banco
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_ventas_reporte
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Cantidad de facturas:"
+msgstr "Cantidad de facturas:"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Cliente"
+msgstr "Cliente"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+msgid "Codigo"
+msgstr "Código"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Comb."
+msgstr "Comb."
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Comb. Exe."
+msgstr "Comb. Exe."
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields.selection,name:l10n_gt_extra.selection__account_move__tipo_gasto__combustible
+msgid "Combustible"
+msgstr "Combustible"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Combustibles"
+msgstr "Combustibles"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Comp."
+msgstr "Comp."
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Comp. Exe."
+msgstr "Comp. Exe."
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields.selection,name:l10n_gt_extra.selection__l10n_gt_extra_impuestos__tipo__compra
+msgid "Compra"
+msgstr "Compra"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields.selection,name:l10n_gt_extra.selection__account_move__tipo_gasto__compra
+msgid "Compra/Bien"
+msgstr "Compra/Bien"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Compras"
+msgstr "Compras"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+msgid "Concepto"
+msgstr "Concepto"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__create_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__create_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__create_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__create_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__create_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__create_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__create_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__create_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__create_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__create_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__create_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__create_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__create_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__create_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__create_date
+msgid "Created on"
+msgstr "Creado en"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+msgid "Credito"
+msgstr "Crédito"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.actions.act_window,help:l10n_gt_extra.action_l10n_gt_extra_impuestos_form
+msgid "Cree un nuevo impuesto global"
+msgstr "Cree un nuevo impuesto global"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__cuenta_bancaria_id
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "Cuenta"
+msgstr "Cuenta"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__cuentas_id
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_mayor
+msgid "Cuentas"
+msgstr "Accounts"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "Código"
+msgstr "Código"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_bank_statement_import_journal_creation__codigo_establecimiento
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_journal__codigo_establecimiento
+msgid "Código de establecimiento"
+msgstr "Código de establecimiento"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "Debe"
+msgstr "Debe"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+msgid "Debito"
+msgstr "Debito"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__cuentas_id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__cuentas_id
+msgid "Diario"
+msgstr "Diario"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__diarios_id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__diarios_id
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_compras_reporte
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_ventas_reporte
+msgid "Diarios"
+msgstr "Diarios"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_bank_statement_import_journal_creation__direccion
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_journal__direccion
+msgid "Dirección"
+msgstr "Dirección"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_banco__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_compras__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_diario__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_inventario__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_mayor__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_partida__display_name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_ventas__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Doc"
+msgstr "Doc"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,help:l10n_gt_extra.field_account_bank_statement_import_journal_creation__usar_referencia
+#: model:ir.model.fields,help:l10n_gt_extra.field_account_journal__usar_referencia
+msgid "El número de la factua se ingresa en Referencia/Descripción"
+msgstr "El número de la factura se ingresa en Referencia/Descripción"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Exento"
+msgstr "Exento"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Exp."
+msgstr "Exp."
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.l10n_gt_view_account_journal_form
+msgid "Extra"
+msgstr "Extra"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_l10n_gt_extra_impuestos
+msgid "Extra Impuestos"
+msgstr "Extra Impuestos"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_l10n_gt_extra_impuestos_rangos
+msgid "Extra Impuestos Rangos"
+msgstr "Extra Impuestos Rangos"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Fecha"
+msgstr "Fecha"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__fecha_hasta
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__fecha_hasta
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__fecha_hasta
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__fecha_hasta
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__fecha_hasta
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__fecha_hasta
+msgid "Fecha Final"
+msgstr "Fecha Final"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__fecha_desde
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__fecha_desde
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__fecha_desde
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__fecha_desde
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__fecha_desde
+msgid "Fecha Inicial"
+msgstr "Fecha Inicial"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_payment__fecha_anulacion
+msgid "Fecha anulación"
+msgstr "Fecha anulación"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_move__final_rango
+msgid "Final Rango"
+msgstr "Rango Final"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__folio_inicial
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__folio_inicial
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__folio_inicial
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__folio_inicial
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__folio_inicial
+msgid "Folio Inicial"
+msgstr "Folio Inicial"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Folio:"
+msgstr "Folio:"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "Haber"
+msgstr "Haber"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_banco__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_compras__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_diario__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_inventario__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_mayor__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_partida__id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_ventas__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "IVA"
+msgstr "IVA"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Imp."
+msgstr "Imp."
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Importaciones"
+msgstr "Importaciones"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields.selection,name:l10n_gt_extra.selection__account_move__tipo_gasto__importacion
+msgid "Importación/Exportación"
+msgstr "Importación/Exportación"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.report,name:l10n_gt_extra.action_reporte_partida
+msgid "Imprimir Asiento Detallado"
+msgstr "Imprimir Asiento Detallado"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__impuesto_id
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__impuesto_id
+msgid "Impuesto"
+msgstr "Impuesto"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__impuesto_id
+msgid "Impuesto global"
+msgstr "Impuesto global"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__impuestos_ids
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.l10n_gt_extra_view_impuesto_tree
+msgid "Impuestos"
+msgstr "Impuestos"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.act_window,name:l10n_gt_extra.action_l10n_gt_extra_impuestos_form
+#: model:ir.ui.menu,name:l10n_gt_extra.menu_action_l10n_gt_extra_impuesto_form
+msgid "Impuestos globales"
+msgstr "Impuestos globales"
+
+#. module: l10n_gt_extra
+#: model:ir.ui.menu,name:l10n_gt_extra.menu_informes
+msgid "Informes de Guatemala"
+msgstr "Informes de Guatemala"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_move__inicial_rango
+msgid "Inicial Rango"
+msgstr "Rango Inicial"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_account_journal
+msgid "Journal"
+msgstr "Diario"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_account_move
+msgid "Journal Entries"
+msgstr "Asientos contables"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_bank_statement_import_journal_creation__facturas_por_rangos
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_journal__facturas_por_rangos
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_move__diario_facturas_por_rangos
+msgid "Las facturas se ingresan por rango"
+msgstr "Las facturas se ingresan por rango"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_banco____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_compras____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_diario____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_inventario____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_mayor____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_partida____last_update
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_report_l10n_gt_extra_reporte_ventas____last_update
+msgid "Last Modified on"
+msgstr "Última modificación en"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__write_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__write_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__write_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__write_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__write_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__write_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__write_uid
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_banco__write_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__write_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__write_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_inventario__write_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__write_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__write_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__write_date
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__write_date
+msgid "Last Updated on"
+msgstr "Última actualización en"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.report,name:l10n_gt_extra.action_reporte_diario
+msgid "Libro Diario"
+msgstr "Libro Diario"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.report,name:l10n_gt_extra.action_reporte_inventario
+msgid "Libro Inventario"
+msgstr "Libro Inventario"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.report,name:l10n_gt_extra.action_reporte_mayor
+msgid "Libro Mayor"
+msgstr "Libro Mayor"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.act_window,name:l10n_gt_extra.window_reporte_banco
+#: model:ir.actions.report,name:l10n_gt_extra.action_reporte_banco
+#: model:ir.ui.menu,name:l10n_gt_extra.menu_asistente_reporte_banco
+msgid "Libro de banco"
+msgstr "Libro de banco"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.act_window,name:l10n_gt_extra.window_reporte_compras
+#: model:ir.actions.report,name:l10n_gt_extra.action_reporte_compras
+#: model:ir.ui.menu,name:l10n_gt_extra.menu_asistente_reporte_compras
+msgid "Libro de compras"
+msgstr "Libro de compras"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.act_window,name:l10n_gt_extra.window_reporte_ventas
+#: model:ir.actions.report,name:l10n_gt_extra.action_reporte_ventas
+#: model:ir.ui.menu,name:l10n_gt_extra.menu_asistente_reporte_ventas
+msgid "Libro de ventas"
+msgstr "Libro de ventas"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.act_window,name:l10n_gt_extra.window_reporte_diario
+#: model:ir.ui.menu,name:l10n_gt_extra.menu_asistente_reporte_diario
+msgid "Libro diario"
+msgstr "Libro diario"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.act_window,name:l10n_gt_extra.window_reporte_inventario
+#: model:ir.ui.menu,name:l10n_gt_extra.menu_asistente_reporte_inventario
+msgid "Libro inventario"
+msgstr "Libro inventario"
+
+#. module: l10n_gt_extra
+#: model:ir.actions.act_window,name:l10n_gt_extra.window_reporte_mayor
+#: model:ir.ui.menu,name:l10n_gt_extra.menu_asistente_reporte_mayor
+msgid "Libro mayor"
+msgstr "Libro mayor"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields.selection,name:l10n_gt_extra.selection__account_move__tipo_gasto__mixto
+msgid "Mixto"
+msgstr "Mixto"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.l10n_gt_view_res_partner_filter
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "NIT"
+msgstr "NIT"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Neto"
+msgstr "Neto"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_res_partner__no_validar_nit
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_res_users__no_validar_nit
+msgid "No validar NIT"
+msgstr "No validar NIT"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__nombre
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+msgid "Nombre"
+msgstr "Nombre"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_compras__name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_mayor__name
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__name
+msgid "Nombre archivo"
+msgstr "Nombre archivo"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_move__nota_debito
+msgid "Nota de debito"
+msgstr "Nota de debito"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_payment__numero_viejo
+msgid "Numero Viejo"
+msgstr "Numero Viejo"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_account_payment
+msgid "Payments"
+msgstr "Pagos"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Peq."
+msgstr "Peq."
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_res_partner__pequenio_contribuyente
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_res_users__pequenio_contribuyente
+msgid "Pequeño Contribuyente"
+msgstr "Pequeño Contribuyente"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Pequeños contribuyentes"
+msgstr "Pequeños contribuyentes"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_diario__primer_de_asiento
+msgid "Primer No. de Asiento"
+msgstr "Primer No. de Asiento"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Proveedor"
+msgstr "Proveedor"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__rango_final
+msgid "Rango final"
+msgstr "Rango final"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos_rangos__rango_inicial
+msgid "Rango inicial"
+msgstr "Rango inicial"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__rangos_ids
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.l10n_gt_extra_view_impuestos_form
+msgid "Rangos"
+msgstr "Rangos"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_compras_reporte
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_banco
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_ventas_reporte
+msgid "Reporte"
+msgstr "Reporte"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_report_l10n_gt_extra_reporte_banco
+msgid "Reporte Banco"
+msgstr "Reporte Banco"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_report_l10n_gt_extra_reporte_compras
+msgid "Reporte Compras"
+msgstr "Reporte Compras"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_report_l10n_gt_extra_reporte_diario
+msgid "Reporte Diario"
+msgstr "Reporte Diario"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_report_l10n_gt_extra_reporte_inventario
+msgid "Reporte Inventario"
+msgstr "Reporte Inventario"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_report_l10n_gt_extra_reporte_mayor
+msgid "Reporte Mayor"
+msgstr "Reporte Mayor"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_report_l10n_gt_extra_reporte_partida
+msgid "Reporte Partida"
+msgstr "Reporte Partida"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_report_l10n_gt_extra_reporte_ventas
+msgid "Reporte Ventas"
+msgstr "Reporte Ventas"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_compras_reporte
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_mayor
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_ventas_reporte
+msgid "Reporte excel"
+msgstr "Reporte excel"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_asistente_reporte_ventas__resumido
+msgid "Resumido"
+msgstr "Resumido"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+msgid "Saldo"
+msgstr "SALDO"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+msgid "Saldo Final"
+msgstr "Saldo Final"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+msgid "Saldo Inicial"
+msgstr "Saldo Inicial"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_diario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_mayor
+msgid "Seleccione Cuentas y rango de fecha"
+msgstr "Seleccione Cuentas y rango de fecha"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_reporte_banco
+msgid "Seleccione cuenta y rango de fecha"
+msgstr "Seleccione cuenta y rango de fecha"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_ventas_reporte
+msgid "Seleccione diario peridodos"
+msgstr "Seleccione diario peridodos"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.asistente_compras_reporte
+msgid "Seleccione diario y rango de fecha"
+msgstr "Seleccione diario y rango de fecha"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_move__serie_rango
+msgid "Serie Rango"
+msgstr "Serie Rango"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Serv."
+msgstr "Serv."
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Serv. Exe."
+msgstr "Serv. Exe."
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields.selection,name:l10n_gt_extra.selection__account_move__tipo_gasto__servicio
+msgid "Servicio"
+msgstr "Servicio"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Servicios"
+msgstr "Servicios"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "TOTALES"
+msgstr "TOTALES"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_partida
+msgid "TOTALES:"
+msgstr "TOTALES:"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_l10n_gt_extra_impuestos__tipo
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Tipo"
+msgstr "Tipo"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_move__tipo_gasto
+msgid "Tipo de Gasto"
+msgstr "Tipo de Gasto"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Total"
+msgstr "Total"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+msgid "Total credito fiscal:"
+msgstr "Total credito fiscal:"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Total débito fiscal:"
+msgstr "Total débito fiscal:"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_compras
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Totales"
+msgstr "Totales"
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_bank_statement_import_journal_creation__usar_referencia
+#: model:ir.model.fields,field_description:l10n_gt_extra.field_account_journal__usar_referencia
+msgid "Usar referencia para libro de ventas"
+msgstr "Usar referencia para libro de ventas"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Vent."
+msgstr "Vent."
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Vent. Exe."
+msgstr "Vent. Exe."
+
+#. module: l10n_gt_extra
+#: model:ir.model.fields.selection,name:l10n_gt_extra.selection__l10n_gt_extra_impuestos__tipo__venta
+msgid "Venta"
+msgstr "Venta"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_ventas
+msgid "Ventas"
+msgstr "Ventas"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_l10n_gt_extra_asistente_reporte_banco
+msgid "Wizard Bank Report"
+msgstr "Asistente reporte de banco"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_l10n_gt_extra_asistente_reporte_mayor
+msgid "Wizard General Ledger Fiscal"
+msgstr "Asistente de Libro Mayor Fiscal"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_l10n_gt_extra_asistente_reporte_inventario
+msgid "Wizard Inventory Report"
+msgstr "Asistente de reporte de Libro de Inventarios"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_l10n_gt_extra_asistente_reporte_diario
+msgid "Wizard Journal Fiscal"
+msgstr "Asistente de Reporte de Diario Fiscal"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_l10n_gt_extra_asistente_reporte_compras
+msgid "Wizard Libro Compras GT"
+msgstr "Asistente de Libro de Compras"
+
+#. module: l10n_gt_extra
+#: model:ir.model,name:l10n_gt_extra.model_l10n_gt_extra_asistente_reporte_ventas
+msgid "Wizard Libro Ventas"
+msgstr "Asistente de Libro de Ventas"
+
+#. module: l10n_gt_extra
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_banco
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_inventario
+#: model_terms:ir.ui.view,arch_db:l10n_gt_extra.reporte_mayor
+msgid "al:"
+msgstr "al:"

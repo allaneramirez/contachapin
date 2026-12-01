@@ -1,0 +1,23 @@
+{
+    'name': 'Bisel Sequence In',
+    'version': '14.0.0.5',
+    'description': 'Bisel Sequence In',
+    'category': 'Extra Tools',
+    'author': 'DataInteger Consultancy Services LLP',
+    'maintainer': 'DataInteger Consultancy Services LLP',
+    'company': 'DataInteger Consultancy Services LLP',
+    'website': 'https://www.datainteger.com',
+    'depends': ['base', 'product', 'purchase', 'purchase_stock', 'account', 'stock', 'mrp'],
+    'data': [
+        'security/ir.model.access.csv',
+        'views/purchase_views.xml',
+        'views/mrp_views.xml',
+        'views/stock_views.xml',
+        'views/product_views.xml',
+        'views/account_views.xml',
+    ],
+    'demo': [],
+    'installable': True,
+    'application': True,
+    'license': 'OPL-1',
+}

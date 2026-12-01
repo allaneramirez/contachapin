@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_principal_cateogory_user,principal_category_user,model_category_principal,base.group_user,1,1,1,1
+access_type_user,item_type_user,model_item_type,base.group_user,1,1,1,1
+access_celebration_day,celebration_day_user,model_celebration_day,base.group_user,1,1,1,1
+access_animal_character,animal_character_user,model_animal_character,base.group_user,1,1,1,1
+access_forged_steel,forged_steel_user,model_forged_steel,base.group_user,1,1,1,1
+access_extra_decoration,extra_decoration_user,model_extra_decoration,base.group_user,1,1,1,1
+access_product_materials,product_materials_user,model_product_materials,base.group_user,1,1,1,1
+access_product_colors,product_colors_user,model_product_colors,base.group_user,1,1,1,1

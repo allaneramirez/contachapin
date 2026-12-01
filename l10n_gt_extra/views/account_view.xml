@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        
+        <record id="l10n_gt_view_move_form" model="ir.ui.view">
+            <field name="name">l10n_gt_extra.account.move.form</field>
+            <field name="model">account.move</field>
+            <field name="inherit_id" ref="account.view_move_form"/>
+            <field name="arch" type="xml">
+                <!--<button name="button_draft" position="after">
+                    <button name="impuesto_global" id="impuesto_global" string="Generar Impuesto" class="btn-primary" type="object"/>
+                </button>-->
+                <field name="fiscal_position_id" position="after">
+                    <field name="tipo_gasto"/>
+                    <field name="nota_debito"/>
+                    <field name="diario_facturas_por_rangos" invisible="1"/>
+                    <field name="serie_rango" attrs="{'invisible': [('diario_facturas_por_rangos','=',False)]}"/>
+                    <field name="inicial_rango" attrs="{'invisible': [('diario_facturas_por_rangos','=',False)]}"/>
+                    <field name="final_rango" attrs="{'invisible': [('diario_facturas_por_rangos','=',False)]}"/>
+                    <field name="exe_cancel_move" />
+					<field name="exe_cancel_date" />
+                </field>
+                <xpath expr="//field[@name='journal_id']" position="attributes">
+						<attribute name="domain">[]</attribute>
+				</xpath>
+            </field>
+        </record>
+        
+        <record id="l10n_gt_view_account_payment_form" model="ir.ui.view">
+            <field name="name">l10n_gt_extra.account.payment.form</field>
+            <field name="model">account.payment</field>
+            <field name="inherit_id" ref="account.view_account_payment_form"/>
+            <field name="arch" type="xml">
+                <data>
+                    <header position="inside">
+                        <button name="anular" states="posted" string="Anular" type="object" groups="account.group_account_user"/>
+                    </header>
+                    <xpath expr="//group/group[3]" position="after">
+                        <group>
+                            <field name="anulado" readonly="1" groups="account.group_account_user" />
+                            <field name="fecha_anulacion" readonly="1" groups="account.group_account_user" />
+                            <field name="numero_viejo" attrs="{'invisible':[('state','!=','draft')]}" readonly="True" groups="account.group_account_user" />
+                        </group>
+                    </xpath>
+                </data>
+            </field>
+        </record>
+        
+        <record id="l10n_gt_view_account_payment_tree" model="ir.ui.view">
+            <field name="name">l10n_gt_extra.account.supplier.payment.tree</field>
+            <field name="model">account.payment</field>
+            <field name="inherit_id" ref="account.view_account_payment_tree"/>
+            <field name="arch" type="xml">
+                <field name="name" position="after">
+                    <field name="fecha_anulacion" groups="account.group_account_user" />
+                </field>
+            </field>
+        </record>
+               
+        <record id="l10n_gt_view_account_journal_form" model="ir.ui.view">
+            <field name="name">l10n_gt_extra.view_account_journal_form</field>
+            <field name="model">account.journal</field>
+            <field name="type">form</field>
+            <field name="inherit_id" ref="account.view_account_journal_form"/>
+            <field name="arch" type="xml">
+                <notebook position="inside">
+                    <page string="Extra">
+                        <group name="extra" string="Extra">
+                            <group>
+                                <field name="direccion" attrs="{'invisible': [('type', 'not in', ['sale', 'purchase'])]}"/>
+                                <field name="codigo_establecimiento" attrs="{'invisible': [('type', 'not in', ['sale', 'purchase'])]}"/>
+                                <field name="facturas_por_rangos" attrs="{'invisible': [('type', 'not in', ['sale'])]}"/>
+                                <field name="usar_referencia" attrs="{'invisible': [('type', 'not in', ['sale'])]}"/>
+                            </group>
+                        </group>
+                    </page>
+                </notebook>
+            </field>
+        </record>
+        
+    </data>
+</odoo>

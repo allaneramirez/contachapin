@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <data>
+
+        <record model="res.groups" id="can_update_quantity_on_product">
+            <field name="name">Can Update QTY on Product</field>
+            <field name="implied_ids" eval="[(4, ref('base.user_admin'))]"/>
+        </record>
+
+    </data>
+
+</odoo>

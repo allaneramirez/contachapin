@@ -1,0 +1,227 @@
+    # Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* es_tc_journal_entry
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-09-17 23:01+0000\n"
+"PO-Revision-Date: 2023-09-17 17:02-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_GT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.3.2\n"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__tc_commission
+msgid "% Tc Commission"
+msgstr "% Comisión TC"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields.selection,name:es_tc_journal_entry.selection__credit_target_wizard__commission_percentage_to_use__12_installments
+msgid "12 Installments"
+msgstr "12 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__perc_commission_12_installments
+msgid "12 installments percentage"
+msgstr "% comisión p/12 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields.selection,name:es_tc_journal_entry.selection__credit_target_wizard__commission_percentage_to_use__18_installments
+msgid "18 Installments"
+msgstr "18 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__perc_commission_18_installments
+msgid "18 installments percentage"
+msgstr "% comisión p/18 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields.selection,name:es_tc_journal_entry.selection__credit_target_wizard__commission_percentage_to_use__3_installments
+msgid "3 Installments"
+msgstr "3 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__perc_commission_3_installments
+msgid "3 installments percentage"
+msgstr "% comisión p/3 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields.selection,name:es_tc_journal_entry.selection__credit_target_wizard__commission_percentage_to_use__6_installments
+msgid "6 Installments"
+msgstr "6 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__perc_commission_6_installments
+msgid "6 installments percentage"
+msgstr "% comisión p/6 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields.selection,name:es_tc_journal_entry.selection__credit_target_wizard__commission_percentage_to_use__9_installments
+msgid "9 Installments"
+msgstr "9 cuotas"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__perc_commission_9_installments
+msgid "9 installments percentage"
+msgstr "% comisión p/9 cuotas"
+
+#. module: es_tc_journal_entry
+#: model_terms:ir.ui.view,arch_db:es_tc_journal_entry.credit_target_wizard_form_view
+msgid "Account Bank To Receive Money"
+msgstr "Cuenta bancaria que recibirá el dinero"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__commission_account_id
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__commission_account_id
+msgid "Account Commission"
+msgstr "Cuenta contable de comisión"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__tax_wilholding_account_id
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__tax_wilholding_account_id
+msgid "Account Wilholding"
+msgstr "Cuenta contable de retención de IVA"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__ref
+msgid "Accounting entry reference"
+msgstr "Referencia del asiento"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__analytic_account_id
+msgid "Analytic Account"
+msgstr "Cuenta Analítica"
+
+#. module: es_tc_journal_entry
+#: model_terms:ir.ui.view,arch_db:es_tc_journal_entry.credit_target_wizard_form_view
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: es_tc_journal_entry
+#: model:ir.model,name:es_tc_journal_entry.model_credit_target_wizard
+#: model_terms:ir.ui.view,arch_db:es_tc_journal_entry.credit_target_wizard_form_view
+msgid "Client Target Automatic Journal Entry"
+msgstr "Generación automática de asientos de liquidación de TC"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__commission_percentage_to_use
+msgid "Commission Percentage To Use"
+msgstr "Porcentaje de Comisión a usar"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__create_date
+msgid "Created on"
+msgstr "Creado en"
+
+#. module: es_tc_journal_entry
+#: model_terms:ir.ui.view,arch_db:es_tc_journal_entry.es_tc_journal_entry_account_journal_views
+msgid "Credit Card Commission"
+msgstr "Comisión de tarjetas de crédito"
+
+#. module: es_tc_journal_entry
+#: model_terms:ir.ui.view,arch_db:es_tc_journal_entry.credit_target_wizard_form_view
+msgid "Data for Compute Journal Items"
+msgstr "Datos para calcular los asientos contables"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__date
+msgid "Date of accounting entry"
+msgstr "Fecha de los asientos contables a generar"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__bank_account_id
+msgid "Default Account"
+msgstr "Cuenta por defecto"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__display_name
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__display_name
+msgid "Display Name"
+msgstr "Mostrar nombre"
+
+#. module: es_tc_journal_entry
+#: model_terms:ir.ui.view,arch_db:es_tc_journal_entry.credit_target_wizard_form_view
+msgid "Generate"
+msgstr "Generar"
+
+#. module: es_tc_journal_entry
+#: code:addons/es_tc_journal_entry/wizard/credit_target_wizard.py:0
+#, python-format
+msgid "Generate Tc Journal Entries"
+msgstr "Generar asientos de TC"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__id
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: es_tc_journal_entry
+#: model:ir.model,name:es_tc_journal_entry.model_account_journal
+msgid "Journal"
+msgstr "Diario"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__journal_id
+msgid "Journal ID"
+msgstr ""
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal____last_update
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard____last_update
+msgid "Last Modified on"
+msgstr "Última modificación el"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Actualizado por"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__write_date
+msgid "Last Updated on"
+msgstr "Actualizado el"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields.selection,name:es_tc_journal_entry.selection__credit_target_wizard__commission_percentage_to_use__normal
+msgid "Normal"
+msgstr "Normal"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__normal_commission_percentage
+msgid "Ordinary percentage"
+msgstr "Porcentaje ordinario"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__tc_transient_account_id
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__tc_transient_account_id
+msgid "Transient Account"
+msgstr "Cuenta transitoria"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_account_journal__tax_wildholding_percentage
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__tax_wildholding_percentage
+msgid "VAT withholding percentage"
+msgstr "Porcentaje de retención del IVA"
+
+#. module: es_tc_journal_entry
+#: model:ir.model.fields,field_description:es_tc_journal_entry.field_credit_target_wizard__normal_commission_percentage
+msgid "commission percentage"
+msgstr "porcentaje de comisión"
+
+#. module: es_tc_journal_entry
+#: model:ir.actions.act_window,name:es_tc_journal_entry.action_credit_target
+msgid "generate tc journal entries"
+msgstr "Generar asientos de TC"

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="dics_stock_report_delivery_document_inherit" inherit_id="stock.report_delivery_document">
+        <xpath expr="//div[@t-if='o.signature']" position="after">
+            <div class="row" style="margin-top: 5.0em; font-size: 0.80em;" >
+                <div class="col-6 text-center">
+                    <p>
+                        <span>Firma conteo:__________________________________</span>
+                    </p>
+                    <p>
+                        <span>Firma verificación:__________________________________</span>
+                    </p>
+                </div>
+                <div class="col-6 text-center">
+                    <p>
+                        <span>Firma de recepción:____________________________________</span>
+                    </p>
+                </div>
+            </div>
+        </xpath>
+    </template>
+</odoo>

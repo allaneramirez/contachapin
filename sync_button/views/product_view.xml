@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record model="ir.ui.view" id="product_form_view_procurement_button">
+            <field name="name">product.template.procurement</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product.product_template_only_form_view"/>
+            <field name="arch" type="xml">
+                <data>
+                    <xpath expr="//notebook" position="before">
+                        <group>
+                            <group>
+                                <field name="odoo_8_id" readonly="1"/>
+                            </group>
+                        </group>
+                    </xpath>
+                </data>
+            </field>
+        </record>
+
+        <record id="sync_product_category_form_view_inherit" model="ir.ui.view">
+            <field name="name">product.category.form</field>
+            <field name="model">product.category</field>
+            <field name="inherit_id" ref="product.product_category_form_view"/>
+            <field name="arch" type="xml">
+                <field name="route_ids" position="after">
+                    <field name="odoo_8_id" invisible="1" readonly="1"/>
+                </field>
+            </field>
+        </record>
+
+
+        <!--        category principal view inherit-->
+        <record id="sync_category_principal_form_view_inherit" model="ir.ui.view">
+            <field name="name">category.principal.form.inherit</field>
+            <field name="model">category.principal</field>
+            <field name="inherit_id" ref="bisel_fields.view_category_principal_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="odoo_8_id" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        item type view inherit-->
+        <record id="sync_item_type_form_view_inherit" model="ir.ui.view">
+            <field name="name">item.type.form.inherit</field>
+            <field name="model">item.type</field>
+            <field name="inherit_id" ref="bisel_fields.view_item_type_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="odoo_8_id" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        celebration day view inherit-->
+        <record id="sync_celebration_day_form_view_inherit" model="ir.ui.view">
+            <field name="name">celebration.day.form.inherit</field>
+            <field name="model">celebration.day</field>
+            <field name="inherit_id" ref="bisel_fields.view_celebration_day_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="odoo_8_id" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+
+
+        <!--        animal character view inherit-->
+        <record id="sync_animal_character_form_view_inherit" model="ir.ui.view">
+            <field name="name">animal.character.form.inherit</field>
+            <field name="model">animal.character</field>
+            <field name="inherit_id" ref="bisel_fields.view_animal_character_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="odoo_8_id" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        forged steel view inherit-->
+        <record id="sync_forged_steel_form_view_inherit" model="ir.ui.view">
+            <field name="name">forged.steel.form.inherit</field>
+            <field name="model">forged.steel</field>
+            <field name="inherit_id" ref="bisel_fields.view_forged_steel_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="odoo_8_id" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        extra decoration view inherit-->
+        <record id="sync_extra_decoration_form_view_inherit" model="ir.ui.view">
+            <field name="name">extra.decoration.form.inherit</field>
+            <field name="model">extra.decoration</field>
+            <field name="inherit_id" ref="bisel_fields.view_extra_decoration_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="odoo_8_id" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        product materials view inherit-->
+        <record id="sync_product_materials_form_view_inherit" model="ir.ui.view">
+            <field name="name">product.materials.form.inherit</field>
+            <field name="model">product.materials</field>
+            <field name="inherit_id" ref="bisel_fields.view_product_materials_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="odoo_8_id" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        product colors view inherit-->
+        <record id="sync_product_colors_form_view_inherit" model="ir.ui.view">
+            <field name="name">product.colors.form.inherit</field>
+            <field name="model">product.colors</field>
+            <field name="inherit_id" ref="bisel_fields.view_product_colors_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="odoo_8_id" readonly="1"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

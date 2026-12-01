@@ -1,0 +1,3893 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rrhh
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 13.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-05-11 09:02+0000\n"
+"PO-Revision-Date: 2021-05-11 04:06-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"Language: es_GT\n"
+"X-Generator: Poedit 2.4.3\n"
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.email_template_for_loan_manager
+msgid ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>\n"
+"    Hello,<br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"     New loan application ${object.loan_id} is come to confirm. You can "
+"access this application:\n"
+"     </p>\n"
+"    </p>\n"
+"        % set signup_url = object.get_signup_url()\n"
+"        <a style=\"display:block; width: 150px; height:20px; margin-left: "
+"120px; color: #DDD; font-family: 'Lucida Grande', Helvetica, Arial, sans-"
+"serif; font-size: 13px; font-weight: bold; text-align: center; text-"
+"decoration: none !important; line-height: 1; padding: 5px 0px 0px 0px; "
+"background-color: #8E0000; border-radius: 5px 5px; background-repeat: "
+"repeat no-repeat;\"\n"
+"           href=\"${signup_url}\">View ${object.state in ('approve') and "
+"'Loan Application' or 'Loan Application'}</a>\n"
+"    <br/>\n"
+"    Thank You,\n"
+"    <br/>\n"
+"    ${user.name}\n"
+"</div>\n"
+"            "
+msgstr ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hola<br/>\n"
+"    <p style=\"margin-left: 50px;\">Nueva solicitud de préstamo $ {object."
+"loan_id} debe confirmarse. Puede acceder a esta solicitud:     </p>\n"
+"    </p>\n"
+"        % set signup_url = object.get_signup_url()\n"
+"        <a style=\"display:block; width: 150px; height:20px; margin-left: "
+"120px; color: #DDD; font-family: 'Lucida Grande', Helvetica, Arial, sans-"
+"serif; font-size: 13px; font-weight: bold; text-align: center; text-"
+"decoration: none !important; line-height: 1; padding: 5px 0px 0px 0px; "
+"background-color: #8E0000; border-radius: 5px 5px; background-repeat: "
+"repeat no-repeat;\"\n"
+"           href=\"${signup_url}\">Ver ${object.state en ('aprobar') y "
+"'Solicitud de préstamo' o 'Solicitud de préstamo'}</a>\n"
+"    <br/>Gracias    <br/>${user.name}\n"
+"</div>\n"
+"            "
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.email_template_for_apporve_loan
+msgid ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hello ${object.employee_id.name}, <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"        ${object.loan_id} of ${object.approved_loan_amt} is approved.\n"
+"    </p>\n"
+"    </p>\n"
+"    <br/>\n"
+"    Thank You,\n"
+"    <br/>\n"
+"    ${user.name}\n"
+"</div>\n"
+"            "
+msgstr ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hola $ {object.employee_id.name} , <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+" ${object.loan_id} por el monto de  ${object.approved_loan_amt} está "
+"aprobado.    </p>\n"
+"    </p>\n"
+"    <br/>Gracias    <br/>${user.name}\n"
+"</div>\n"
+"            "
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.email_template_for_paid_loan
+msgid ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hello ${object.employee_id.name}, <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"        ${object.loan_id} of ${object.total_principal_amt} is Paid.</p>\n"
+"    </p>\n"
+"    <br/>\n"
+"    Thank You,\n"
+"    <br/>\n"
+"    ${user.name}\n"
+"</div>\n"
+"            "
+msgstr ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hola $ {object.employee_id.name} , <br/>\n"
+"    <p style=\"margin-left: 50px;\">$ {object.loan_id} de  {object."
+"total_principal_amt} se ha pagado.</p>\n"
+"    </p>\n"
+"    <br/>Gracias    <br/>${user.name}\n"
+"</div>\n"
+"            "
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.email_template_for_new_loan_emi
+msgid ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hello ${object.employee_id.name}, <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"        For ${object.loan_id} new emi is calculated based on the advanced "
+"payment of ${object.advance_amt}. Please see the attached report.\n"
+"    </p>\n"
+"    </p>\n"
+"    <br/>\n"
+"    Thank You,\n"
+"    <br/>\n"
+"    ${user.name}\n"
+"</div>\n"
+"            "
+msgstr ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hola $ {object.employee_id.name} , <br/>\n"
+"    <p style=\"margin-left: 50px;\">Por {object.loan_id} la nueva cuota "
+"nivelada se calcula en base al pago anticipado de $ {object.advance_amt} . "
+"Consulte el informe adjunto.    </p>\n"
+"    </p>\n"
+"    <br/>Gracias    <br/>${user.name}\n"
+"</div>\n"
+"            "
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.email_template_for_new_loan_rate
+msgid ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hello ${object.employee_id.name}, <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"        For ${object.loan_id} new emi is calculated based on the new annual "
+"interest rate ${object.rate}. Please see the attached report.\n"
+"    </p>\n"
+"    </p>\n"
+"    <br/>\n"
+"    Thank You,\n"
+"    <br/>\n"
+"    ${user.name}\n"
+"</div>\n"
+"            "
+msgstr ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hola $ {object.employee_id.name} , <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"Para $ {object.loan_id} se calcula la nueva cuota nivelada a partir de la "
+"de interés anual $ {object.rate} . Consulte el informe adjunto.    </p>\n"
+"    </p>\n"
+"    <br/>Gracias    <br/>${user.name}\n"
+"</div>\n"
+"            "
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.email_template_for_cancel_loan
+msgid ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hello ${object.employee_id.name}, <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"        Your ${object.loan_id} is Cancelled because ${object."
+"loan_cancel_reason}\n"
+"     </p>\n"
+"     </p>\n"
+"    <br/>\n"
+"    Thank You,\n"
+"    <br/>\n"
+"    ${user.name}\n"
+"</div>\n"
+"            "
+msgstr ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hola $ {object.employee_id.name} , <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"Su $ {object.loan_id} se cancela por la razon: ${object."
+"loan_cancel_reason}\n"
+"     </p>\n"
+"     </p>\n"
+"    <br/>Gracias    <br/>${user.name}\n"
+"</div>\n"
+"            "
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.email_template_for_reject_loan
+msgid ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hello ${object.employee_id.name}, <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"        Your ${object.loan_id} is rejected because ${object.reject_reason}\n"
+"     </p>\n"
+"     </p>\n"
+"    <br/>\n"
+"    Thank You,\n"
+"    <br/>\n"
+"    ${user.name}\n"
+"</div>\n"
+"            "
+msgstr ""
+"\n"
+"<div style=\"font-family: 'Lucica Grande', Ubuntu, Arial, Verdana, sans-"
+"serif; font-size: 12px; color: rgb(34, 34, 34); background-color: rgb(255, "
+"255, 255); \">\n"
+"    <p>Hola $ {object.employee_id.name} , <br/>\n"
+"    <p style=\"margin-left: 50px;\">\n"
+"Su $ {object.loan_id} es rechazado porque ${object.reject_reason}\n"
+"     </p>\n"
+"     </p>\n"
+"    <br/>Gracias    <br/>${user.name}\n"
+"</div>\n"
+"            "
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.loan_contract_mail_template
+msgid ""
+"\n"
+"<div> <center><b> THIS LOAN AGREEMENT (this \"${object.loan_id}\") dated "
+"this ${object.approve_date} </b></center></div>\n"
+"<div> <center> <b> BETWEEN </center></b>\n"
+"<div>\n"
+"<center> <b> ${object.company_id.street}, ${object.company_id.city}, ${user."
+"company_id.state_id.name}, ${user.company_id.zip}, ${object.company_id."
+"country_id.name}\n"
+"<br/> (${object.company_id.name}) </b> <center>\n"
+"<center> <b> AND </b></cenetr> <br/>\n"
+"<center> <b>\n"
+"(${object.employee_id.name})</b> </center> <br/>\n"
+"<br><br>\n"
+"<br><br>\n"
+"<p align=\"left\">\n"
+"<b> IN CONSIDERATION OF </b> the Lender loaning certain monies (the \"Loan"
+"\") to the Borrower,\n"
+"and the Borrower repaying the Loan to the Lender, both parties agree to "
+"keep, perform and fulfill\n"
+"the promises and conditions set out in this Agreement: <br/> <br/>\n"
+"\n"
+"1) <u> <b>Loan Amount & Interest </b> </u><br/>\n"
+"The Lender promises to loan ${object.amount} to the Borrower and the "
+"Borrower promises to\n"
+"repay this principal amount to the Lender, with interest payable on the "
+"unpaid principal at\n"
+"the rate of ${object.rate}% percent per annum, calculated yearly no in "
+"advance. <br/> <br/>\n"
+"2) <u><b>Payment </b></u><br/>\n"
+"This Loan will be repaid in consecutive monthly installments of principal "
+"and interest on\n"
+"the 15 day of each month commencing the month following execution of this "
+"Agreement\n"
+"and continuing until 6/15/2020 with the balance the owing under this "
+"Agreement paid at\n"
+"that time.<br/><br/>\n"
+"3) <u><b> Default </b></u><br/>\n"
+"Notwithstanding anything to the contrary in this Agreement, if the Borrower "
+"defaults in\n"
+"the performance of any obligation under this Agreement, then the Lender may "
+"declare the\n"
+"principal amount owing and interest due under this Agreement at that time "
+"to be\n"
+"immediately due and payable.<br/><br/>\n"
+"4) <u><b> Governing Law </b></u><br/>\n"
+"This Agreement will be construed in accordance with and governed by the "
+"laws of the\n"
+"State.<br/><br/>\n"
+"5) <u><b> Costs </b></u><br/>\n"
+"All costs, expenses and expenditures including, without limitation, the "
+"complete legal\n"
+"costs incurred by enforcing this Agreement as a result of any default by "
+"the Borrower,\n"
+"will be added to the principal then outstanding and will immediately be "
+"paid by the\n"
+"Borrower.<br/><br/>\n"
+"6) <u><b> Binding Effect </b></u><br/>\n"
+"This Agreement will pass to the benefit of and be binding upon the "
+"respective heirs,\n"
+"executors, administrators, successors and permitted assigns of the Borrower "
+"and Lender.\n"
+"The Borrower waives presentment for payment, notice of non-payment, "
+"protest, and\n"
+"notice of protest.<br/><br/>\n"
+"7) <u><b> Amendments </b></u><br/>\n"
+"This Agreement may only be amended or modified by a written instrument "
+"executed by\n"
+"both the Borrower and the Lender.<br/><br/>\n"
+"8) <u><b> Severability </b></u><br/>\n"
+"The clauses and paragraphs contained in this Agreement are intended to be "
+"read and\n"
+"construed independently of each other. If any term, covenant, condition or "
+"provision of\n"
+"this Agreement is held by a court of competent jurisdiction to be invalid, "
+"void or\n"
+"unenforceable, it is the parties' intent that such provision be reduced in "
+"scope by the court\n"
+"only to the extent deemed necessary by that court to render the provision "
+"reasonable and\n"
+"enforceable and the remainder of the provisions of this Agreement will in "
+"no way be\n"
+"affected, impaired or invalidated as a result.<br/><br/>\n"
+"9) <u> <b> General Provisions </b></u><br/>\n"
+"Headings are inserted for the convenience of the parties only and are not "
+"to be considered\n"
+"when interpreting this Agreement. Words in the singular mean and include "
+"the plural and\n"
+"vice versa. Words in the masculine mean and include the feminine and vice "
+"versa.<br/><br/>\n"
+"10) <u><b> Entire Agreement </b> </u><br/>\n"
+"This Agreement constitutes the entire agreement between the parties and "
+"there are no\n"
+"further items or provisions, either oral or otherwise.<br/><br/>\n"
+"\n"
+"</p>\n"
+"<p align=\"left\">\n"
+"<b> IN WITNESS WHEREOF,</b> the parties have duly affixed their signatures "
+"under hand and seal\n"
+"on this ${object.approve_date}.<br/><br/>\n"
+"    </p>\n"
+"</div>\n"
+"            "
+msgstr ""
+"\n"
+"<div style=\"font-size:13px;font-family:&quot;Lucida Grande&quot;, "
+"Helvetica, Verdana, Arial, sans-serif;\"> <center><b style=\"font-weight:"
+"bolder;\"> THIS LOAN AGREEMENT (this \"${object.loan_id}\") dated this "
+"${object.approve_date} </b></center></div>\n"
+"<div style=\"font-size:13px;font-family:&quot;Lucida Grande&quot;, "
+"Helvetica, Verdana, Arial, sans-serif;\"> <center> <b style=\"font-weight:"
+"bolder;\"> BETWEEN </b></center>\n"
+"<div style=\"font-size:13px;font-family:&quot;Lucida Grande&quot;, "
+"Helvetica, Verdana, Arial, sans-serif;\">\n"
+"<center> <b style=\"font-weight:bolder;\"> ${object.company_id.street}, "
+"${object.company_id.city}, ${user.company_id.state_id.name}, ${user."
+"company_id.zip}, ${object.company_id.country_id.name}\n"
+"<br> (${object.company_id.name}) </b> <center>\n"
+"<center> <b style=\"font-weight:bolder;\"> AND </b> <br>\n"
+"<center> <b style=\"font-weight:bolder;\">\n"
+"(${object.employee_id.name})</b> </center> <br>\n"
+"<br><br>\n"
+"<br><br>\n"
+"<p align=\"left\" style=\"margin:0px;font-size:13px;font-family:&quot;"
+"Lucida Grande&quot;, Helvetica, Verdana, Arial, sans-serif;\">\n"
+"<b style=\"font-weight:bolder;\"> IN CONSIDERATION OF </b> the Lender "
+"loaning certain monies (the \"Loan\") to the Borrower,\n"
+"and the Borrower repaying the Loan to the Lender, both parties agree to "
+"keep, perform and fulfill\n"
+"the promises and conditions set out in this Agreement: <br> <br>\n"
+"\n"
+"1) <u> <b style=\"font-weight:bolder;\">Loan Amount &amp; Interest </b> </"
+"u><br>\n"
+"The Lender promises to loan ${object.amount} to the Borrower and the "
+"Borrower promises to\n"
+"repay this principal amount to the Lender, with interest payable on the "
+"unpaid principal at\n"
+"the rate of ${object.rate}% percent per annum, calculated yearly no in "
+"advance. <br> <br>\n"
+"2) <u><b style=\"font-weight:bolder;\">Payment </b></u><br>\n"
+"This Loan will be repaid in consecutive monthly installments of principal "
+"and interest on\n"
+"the 15 day of each month commencing the month following execution of this "
+"Agreement\n"
+"and continuing until 6/15/2020 with the balance the owing under this "
+"Agreement paid at\n"
+"that time.<br><br>\n"
+"3) <u><b style=\"font-weight:bolder;\"> Default </b></u><br>\n"
+"Notwithstanding anything to the contrary in this Agreement, if the Borrower "
+"defaults in\n"
+"the performance of any obligation under this Agreement, then the Lender may "
+"declare the\n"
+"principal amount owing and interest due under this Agreement at that time "
+"to be\n"
+"immediately due and payable.<br><br>\n"
+"4) <u><b style=\"font-weight:bolder;\"> Governing Law </b></u><br>\n"
+"This Agreement will be construed in accordance with and governed by the "
+"laws of the\n"
+"State.<br><br>\n"
+"5) <u><b style=\"font-weight:bolder;\"> Costs </b></u><br>\n"
+"All costs, expenses and expenditures including, without limitation, the "
+"complete legal\n"
+"costs incurred by enforcing this Agreement as a result of any default by "
+"the Borrower,\n"
+"will be added to the principal then outstanding and will immediately be "
+"paid by the\n"
+"Borrower.<br><br>\n"
+"6) <u><b style=\"font-weight:bolder;\"> Binding Effect </b></u><br>\n"
+"This Agreement will pass to the benefit of and be binding upon the "
+"respective heirs,\n"
+"executors, administrators, successors and permitted assigns of the Borrower "
+"and Lender.\n"
+"The Borrower waives presentment for payment, notice of non-payment, "
+"protest, and\n"
+"notice of protest.<br><br>\n"
+"7) <u><b style=\"font-weight:bolder;\"> Amendments </b></u><br>\n"
+"This Agreement may only be amended or modified by a written instrument "
+"executed by\n"
+"both the Borrower and the Lender.<br><br>\n"
+"8) <u><b style=\"font-weight:bolder;\"> Severability </b></u><br>\n"
+"The clauses and paragraphs contained in this Agreement are intended to be "
+"read and\n"
+"construed independently of each other. If any term, covenant, condition or "
+"provision of\n"
+"this Agreement is held by a court of competent jurisdiction to be invalid, "
+"void or\n"
+"unenforceable, it is the parties' intent that such provision be reduced in "
+"scope by the court\n"
+"only to the extent deemed necessary by that court to render the provision "
+"reasonable and\n"
+"enforceable and the remainder of the provisions of this Agreement will in "
+"no way be\n"
+"affected, impaired or invalidated as a result.<br><br>\n"
+"9) <u> <b style=\"font-weight:bolder;\"> General Provisions </b></u><br>\n"
+"Headings are inserted for the convenience of the parties only and are not "
+"to be considered\n"
+"when interpreting this Agreement. Words in the singular mean and include "
+"the plural and\n"
+"vice versa. Words in the masculine mean and include the feminine and vice "
+"versa.<br><br>\n"
+"10) <u><b style=\"font-weight:bolder;\"> Entire Agreement </b> </u><br>\n"
+"This Agreement constitutes the entire agreement between the parties and "
+"there are no\n"
+"further items or provisions, either oral or otherwise.<br><br>\n"
+"\n"
+"</p>\n"
+"<p align=\"left\" style=\"margin:0px;font-size:13px;font-family:&quot;"
+"Lucida Grande&quot;, Helvetica, Verdana, Arial, sans-serif;\">\n"
+"<b style=\"font-weight:bolder;\"> IN WITNESS WHEREOF,</b> the parties have "
+"duly affixed their signatures under hand and seal\n"
+"on this ${object.approve_date}.<br><br>\n"
+"    </p>\n"
+"</center></center></center></div>\n"
+"            </div>"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_contract
+msgid "&amp;bull;"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "(update)"
+msgstr "(actualizar)"
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_hr_payslip__state
+msgid ""
+"* When the payslip is created the status is 'Draft'\n"
+"                \n"
+"* If the payslip is under verification, the status is 'Waiting'.\n"
+"                \n"
+"* If the payslip is confirmed then status is set to 'Done'.\n"
+"                \n"
+"* When user cancel payslip the status is 'Rejected'."
+msgstr ""
+"* Cuando la nómina es creada el estado es 'Borrador'\n"
+"                \n"
+"* Si la nómina está bajo verificación el estado es 'En Espera'.\n"
+"                \n"
+"* Si la nómina está confirmada entonces el estado se cambia a "
+"'Finalizado'.\n"
+"                \n"
+"* Cuando el usuario cancela la nómina el estado es 'Rechazado'."
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "<b style=\"font-size:18px\">Folio No.</b>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "<b>Approved Date </b>"
+msgstr "<b>Fecha de aprobación </b>"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "<b>Interest Rate (%)</b>"
+msgstr "<b>Tasa de interés (%)</b>"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "<b>Loan Amount</b>"
+msgstr "<b>Monto del préstamo</b>"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "<b>Terms</b>"
+msgstr "<b>Téminos y Condiciones</b>"
+
+#. module: rrhh
+#: model:mail.template,body_html:rrhh.email_template_loan_close
+msgid ""
+"<div>\n"
+"                    <p>Dear Employee <b>${object.employee_id.name}</b>,<br/"
+">\n"
+"                    Your loan <b>${object.loan_id}</b> closed "
+"successfully.\n"
+"                    </p>\n"
+"                    <p>Thank you.</p>\n"
+"                </div>\n"
+"            "
+msgstr ""
+"<div>\n"
+"                    <p>Estimado Empleado <b> ${object.employee_id.name} $</"
+"b>,<br/>\n"
+"                     Su préstamo <b>$ {object.loan_id} </b> fue cerrado "
+"exitosamente.</p>\n"
+"                    <p>Gracias.</p>\n"
+"                </div>\n"
+"            "
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<span>&amp;nbsp;</span>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<span>&amp;nbsp;</span> <span>ANEXO</span>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.hr_contract_view_form
+msgid "<span>/ mes</span>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<span>Al: <span>&amp;nbsp;</span></span>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<span>BOLETA DE PAGO</span><span> &amp;nbsp; </span>"
+msgstr "<span>BOLETA DE PAGO</span> <span> &amp;nbsp;</span>"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<span>Del: <span>&amp;nbsp;</span></span>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<span>LIQUIDO A RECIBIR:<span>&amp;nbsp;</span> </span>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<span>] <span>&amp;nbsp;</span></span>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<strong>Cuenta analítica: </strong>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<strong>DPI: <span>&amp;nbsp;</span></strong>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<strong>Departmento/Puesto: </strong>"
+msgstr "<strong>Departamento/Puesto: </strong>"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<strong>Días laborados: </strong>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<strong>Empleado: </strong>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<strong>FECHA: <span>&amp;nbsp;</span></strong>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "<strong>Interest</strong>"
+msgstr "<strong>Interés</strong>"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<strong>Período: </strong>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "<strong>Referencia: </strong>"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "<strong>Total Without Interest</strong>"
+msgstr "<strong>Total sin intereses</strong>"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "<strong>Total</strong>"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__trabajado_extranjero
+msgid "A trabajado en el extranjero"
+msgstr "¿A trabajado en el extranjero?"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid ""
+"AUTORIZADO POR EL MINISTERIO DE TRABAJO Y PREVISION SOCIAL, SEGÚN ARTÍCULO "
+"102 DEL CODIGO DE TRABAJO"
+msgstr ""
+"AUTORIZADO POR EL MINISTERIO DE TRABAJO Y PREVISIÓN SOCIAL, SEGÚN ARTÍCULO "
+"102 DEL CÓDIGO DE TRABAJO"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__journal_id
+msgid "Account Journal"
+msgstr "Diario contable"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__move_id
+msgid "Account Move"
+msgstr "Asiento contable"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Accounting"
+msgstr "Contabilidad"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_needaction
+msgid "Action Needed"
+msgstr "Acción Necesaria"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__actividad_economica
+msgid "Actividad economica"
+msgstr "Actividad económica"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__actividad_economica
+msgid "Actividad económica"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__actividad_gran_grupo
+msgid "Actividad gran grupo"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_type_form
+msgid "Add"
+msgstr "Añadir"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__advance_amt
+msgid "Advance Amount"
+msgstr "Monto anticipado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__loan_advance_payment_id
+msgid "Advance Payment"
+msgstr "Pago anticipado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__agrupado
+msgid "Agrupado por cuenta analítica"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__aguinaldo_ids
+msgid "Aguinaldo"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_04
+msgid "Aguinaldo (8.333%)"
+msgstr ""
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "All the uploaded document must be in approved state."
+msgstr "Todos los documentos cargados deben estar en estado aprobado."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__amount
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__amount
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__amount
+msgid "Amount"
+msgstr "Importe"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__paid
+msgid "Amount Disbursed"
+msgstr "Monto desembolsado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__paid_amount
+msgid "Amount To Pay"
+msgstr "Monto a Pagar"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_contract__custom_analytic_tag_ids
+#: model:ir.model.fields,field_description:rrhh.field_hr_salary_rule__custom_analytic_tag_ids
+msgid "Analytic Tags"
+msgstr "Etiquetas analíticas"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__interest_rate
+msgid "Annual Interest Rate"
+msgstr "Tasa de interés anual"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__rate
+msgid "Annual Rate"
+msgstr "Tasa Anual"
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_20
+msgid "Anticipo de Sueldo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__anticipos_ids
+msgid "Anticipos"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__apellido_casada
+msgid "Apellido casada"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_applicant_category
+#: model:ir.model,name:rrhh.model_applicant_category
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__app_categ_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__app_categ_ids
+#: model:ir.ui.menu,name:rrhh.menu_applicant_category
+#: model_terms:ir.ui.view,arch_db:rrhh.applicant_category_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.applicant_category_tree_view
+msgid "Applicant Category"
+msgstr "Categoría de aplicación"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_adjustment_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_advance_payment_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Apply"
+msgstr "Aplicar"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__application_date
+msgid "Apply Date"
+msgstr "Fecha de Aplicación"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__apply_multiple_loan
+msgid "Apply Multiple Loan"
+msgstr "Aplicar préstamo múltiple"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__approve_date
+msgid "Approve Date"
+msgstr "Fecha de aprobación"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Approve Loan"
+msgstr "Aprobar préstamo"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Approve the document request"
+msgstr "Aprobar la solicitud de documento"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__approved
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application_document__state__approved
+msgid "Approved"
+msgstr "Aprobado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__approved_date
+msgid "Approved Date"
+msgstr "Fecha aprobada"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Approved Documents"
+msgstr "Documentos aprobados"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__approved_loan_amt
+msgid "Approved Loan Amount"
+msgstr "Monto a aprobar del préstamo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__approved_user_id
+msgid "Approved User"
+msgstr "Usuario aprobado"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Approved amount exceed the limit %d."
+msgstr "El importe aprobado supera el límite %d."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Approved amount you entered is lower than the minimum amount %d."
+msgstr "El importe aprobado que ingresó es inferior al importe mínimo %d."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__archivo
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__archivo
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__archivo
+msgid "Archivo"
+msgstr ""
+
+#. module: rrhh
+#: code:addons/rrhh/wizard/loan_calc.py:0
+#, python-format
+msgid "Are you sure you want to calculate the emi based on this amount %d."
+msgstr ""
+"¿Está seguro de que desea calcular la cuota nivelada en función de esta "
+"cantidad %d."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_attachment_count
+msgid "Attachment Count"
+msgstr "Conteo de archivos adjuntos"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__anio
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_libro_salarios__anio
+msgid "Año"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__anio_inicio_operaciones
+msgid "Año inicio de operaciones"
+msgstr "Año de inicio de operaciones"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__balance_amt
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__balance_amt
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__balance_amt
+msgid "Balance"
+msgstr "Saldo"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Banco a depositar"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_prepayment__type__bank
+msgid "Bank"
+msgstr "Banco"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__bank_acc_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__bank_acc_id
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Bank Account"
+msgstr "Cuenta bancaria"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__account_journal_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__account_journal_id
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Bank Journal"
+msgstr "Diario del banco"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__barrio_colonia
+msgid "Barrio o Colonia"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_contract__base_extra
+msgid "Base Extra"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_hr_employee_base
+msgid "Basic Employee"
+msgstr "Empleado Básico"
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_02
+msgid "Bonificacion Incentivo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__bonificacion_ids
+msgid "Bonificacion incentivo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__boni_incentivo_decreto_ids
+msgid "Bonificacion incentivo decreto"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__bonificaciones_adicionales_ids
+msgid "Bonificaciones adicionales"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Bonificación Incentivo Decreto 37-2001"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_17
+msgid "Bonificación Meta"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Bonificación anual 42-92,Aguinaldo Decreto 76-78"
+msgstr "Bonificación anual 42-92,Decreto Aguinaldo 76-78"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__bono_ids
+msgid "Bono 14"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_03
+msgid "Bono 14 (8.333%)"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_employee_form
+msgid "Campos Especificos"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application_document__state__cancel
+#: model_terms:ir.ui.view,arch_db:rrhh.interest_rate_history_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_adjustment_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_advance_payment_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_wizard_form
+#: model_terms:ir.ui.view,arch_db:rrhh.wizard_loan_form_view
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Cancel the document request"
+msgstr "Cancelar la solicitud de documento"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__loan_cancel_reason
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Cancellation Reason"
+msgstr "Motivo de cancelación"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__cancel
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_prepayment__type__card
+msgid "Card"
+msgstr "Tarjeta"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__card_no
+msgid "Card No."
+msgstr "Tarjeta No."
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_prepayment__type__cash
+msgid "Cash"
+msgstr "Efectivo"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__periodo_planilla__c
+msgid "Catorcenal"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__centro_trabajo_id
+msgid "Centro Trabajo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_res_company_centro_trabajo
+msgid "Centro de trabajo"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_company_form
+msgid "Centros"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__centro_trabajo_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.view_company_form
+msgid "Centros de trabajo"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_type_form
+msgid "Change"
+msgstr "Cambio"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_type.py:0
+#, python-format
+msgid "Change Interest Rate"
+msgstr "Cambiar la tasa de interés"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_type.py:0
+#, python-format
+msgid "Change Interest Rate History"
+msgstr "Cambiar el historial de tasas de interés"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_loan_adjustment
+#: model:ir.ui.menu,name:rrhh.main_menu_loan_adjustment
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_adjustment_form_view
+msgid "Change Rate"
+msgstr "Tasa de cambio"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__cheque_no
+msgid "Cheque No."
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__clase_planilla
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__clase_planilla
+msgid "Clase de planilla"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.emp_payslip_payment_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_calc_form
+msgid "Close"
+msgstr "Cerrar"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__close
+msgid "Closed"
+msgstr "Cerrado"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Cod. de empleado"
+msgstr "Código de empleado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__codigo_actividad_economica
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__codigo_actividad_economica
+msgid "Codigo actividad economica"
+msgstr "Código actividad económica"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__codigo_centro_trabajo
+msgid "Codigo de centro de trabajo asignado"
+msgstr "Código de centro de trabajo asignado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__codigo_centro_trabajo
+msgid "Codigo del centro de trabajo"
+msgstr "Código del centro de trabajo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__codigo_departamento
+msgid "Codigo departamento"
+msgstr "Código departamento"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__codigo_departamento
+msgid "Codigo departamento de la Republica"
+msgstr "Código departamento de la República"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__codigo_municipio
+msgid "Codigo municipio de la Republica"
+msgstr "Código municipio de la República"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__codigo_ocupacion
+msgid "Codigo ocupacion"
+msgstr "Código ocupación"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_rrhh_planilla_columna
+msgid "Columna de planilla"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__columna_id
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_columna_form
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_form
+msgid "Columnas"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_23
+msgid "Comisiones"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_res_company
+msgid "Companies"
+msgstr "Compañías"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__company_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__company_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__company_id
+msgid "Company"
+msgstr "Compañía"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__company_id
+msgid "Compañia"
+msgstr "Compañía"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__tipo_afiliados__c
+msgid "Con IVS"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__condicion_laboral
+msgid "Condicion laboral"
+msgstr "Condición laboral"
+
+#. module: rrhh
+#: model_terms:ir.actions.act_window,help:rrhh.action_planilla
+msgid "Configuración de planillas para generar reportes en Excel"
+msgstr "Configuración de planillas para generar informes en Excel"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.emp_payslip_payment_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.wizard_loan_form_view
+msgid "Confirm"
+msgstr "Confirmar"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__contabilidad_completa
+msgid "Contabilidad completa"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__contacto_emergencia
+msgid "Contacto de Emergencia"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.actions.report,name:rrhh.loan_contract_report
+msgid "Contract"
+msgstr "Contrato"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_contract__name
+msgid "Contract Reference"
+msgstr "Referencia contrato"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__contratar_personal
+msgid "Contratar nuevo personal"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_company_form
+msgid "Contrato"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__correo_electronico
+msgid "Correo electronico"
+msgstr "Correo electrónico"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__create_entries
+msgid "Create Entries"
+msgstr "Crear entradas"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_document__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_libro_salarios__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__create_uid
+#: model:ir.model.fields,field_description:rrhh.field_wizard_loan__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category__create_date
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__create_date
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__create_date
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__create_date
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_document__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__create_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__create_date
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__create_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__create_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__create_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_libro_salarios__create_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__create_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__create_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__create_date
+#: model:ir.model.fields,field_description:rrhh.field_wizard_loan__create_date
+msgid "Created on"
+msgstr "Creado en"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Cuenta"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Cuenta a depositar"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_payslip__cuenta_analitica_id
+msgid "Cuenta analítica"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Cuota laboral IGSS"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__currency_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__currency_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__currency_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__currency_id
+msgid "Currency"
+msgstr "Moneda"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Customer Account"
+msgstr "Cuenta de cliente"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__codigo
+msgid "Código"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__codigo_empleado
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee_base__codigo_empleado
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee_public__codigo_empleado
+msgid "Código del empleado"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__codigo_municipio
+msgid "Código municipio"
+msgstr "Código municipal"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "DEDUCCIONES"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "DEDUCCIONES LEGALES"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "DEVENGADO"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__date
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__date
+msgid "Date"
+msgstr "Fecha"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_adjustment__operation__decrease
+msgid "Decrease"
+msgstr "Reducción"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__decreto_ids
+msgid "Decreto"
+msgstr "DECRETO"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__departamento_republica
+msgid "Departamento de la república donde laboran los empleados "
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__department_id
+msgid "Department"
+msgstr "Departamento"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__departamento_id
+msgid "Departmento"
+msgstr "Departamento"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_employee_form
+msgid "Departmento..."
+msgstr "Departamento..."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__departamento_republica
+msgid "Depto. de la Rep. donde laboran los empleados"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_work_entry_type__descontar_nomina
+msgid "Descontar en nómina"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__descripcion
+msgid "Descripción"
+msgstr "Descripción"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__descuentos_ids
+msgid "Descuentos"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Descuentos ISR"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__hr_contract__motivo_terminacion__despido
+msgid "Despido"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__hr_contract__motivo_terminacion__despido_justificado
+msgid "Despido Justificado"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Devoluciones I.S.R. y otras"
+msgstr "Devoluciones I.S.R. y otros"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__devolucion_isr_otro_ids
+msgid "Devolución ISR"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Dias Trabajados"
+msgstr "Días Trabajados"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__direccion_centro_trabajo
+msgid "Direccion del centro de trabajo"
+msgstr "Dirección del centro de trabajo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__direccion
+msgid "Dirección"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__amount
+msgid "Disbursed Loan Amount"
+msgstr "Monto desembolsado del préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Disbursed Loan amount exceed the limit %d."
+msgstr "Mónto del préstamo desembolsado excede el límite %d."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Disbursed amount and Approved Loan amount should be same."
+msgstr ""
+"El monto desembolsado y el monto aprobado del Préstamo deben ser los mismos."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Disbursed amount you entered is lower than the minimum amount %d."
+msgstr "El monto desembolsado introducido es inferior al importe mínimo %d."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category__display_name
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__display_name
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__display_name
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__display_name
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_document__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__display_name
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__display_name
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_informe_empleador__display_name
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_libro_salarios__display_name
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_planilla_pdf__display_name
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_recibo__display_name
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_report_loan_contract__display_name
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_report_loan_summary__display_name
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__display_name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__display_name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__display_name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_libro_salarios__display_name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__display_name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__display_name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__display_name
+#: model:ir.model.fields,field_description:rrhh.field_wizard_loan__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__document
+msgid "Document"
+msgstr "Documento"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Document(s)"
+msgstr "Documento(s)"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category__loan_doc_ids
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__loan_doc_ids
+msgid "Documents"
+msgstr "Documentos"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_prepayment__state__done
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_prepayment_form_view
+msgid "Done"
+msgstr "Hecho"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__draft
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application_document__state__draft
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_payment__state__draft
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_prepayment__state__draft
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__payslip_due_amount
+msgid "Due Amount"
+msgstr "Monto adeudado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__due_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__due_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__due_date
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "Due Date"
+msgstr "Fecha vencimiento"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Días"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__emi_calculated
+msgid "EMI Calculated"
+msgstr "Cuota nivelada calculada"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__edad
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Edad"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_mail_template
+msgid "Email Templates"
+msgstr "Plantillas de correo electrónico"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_contract
+msgid "Email:"
+msgstr "Correo electrónico:"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_hr_employee
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__employee_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__employee_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__employee_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__employee_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__employee_id
+msgid "Employee"
+msgstr "Empleado"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_hr_contract
+msgid "Employee Contract"
+msgstr "Contrato de empleado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__emp_loan_acc_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__emp_loan_acc_id
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Employee Loan Account"
+msgstr "Cuenta para préstamos a empleados"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_emp_payslip_payment
+msgid "Employee Payslip Payment"
+msgstr "Pago de planilla del empleado"
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_hr_contract__wage
+msgid "Employee's monthly gross wage."
+msgstr "Salario bruto mensual por empleado."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__entrada_id
+msgid "Entradas"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_payslip__etiqueta_empleado_ids
+msgid "Etiqueta empleado"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__etnia
+msgid "Etnia"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__sindicato
+msgid "Existe sindicato"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__existing_rate
+msgid "Existing Rate"
+msgstr "Tasa existente"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_employee_form
+msgid "Extendido en"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__extra_ordinario_ids
+msgid "Extra ordinario"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__origen_compania__extranjero
+msgid "Extranjero"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Extraordinarias"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Extraordinario"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__extras_ids
+msgid "Extras"
+msgstr "Extra"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__extras_ordinarias_ids
+msgid "Extras ordinarias"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__fax
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__fax
+msgid "Fax"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Fecha de Ingreso"
+msgstr "Fecha de ingreso"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Fecha de ingreso"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_contract__fecha_reinicio_labores
+msgid "Fecha de reinicio labores"
+msgstr "Fecha de reinicio de labores"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__fecha_final
+msgid "Fecha final de liquidación"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Fecha finalizac. de relación laboral"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__fecha_inicial
+msgid "Fecha inicial liquidación"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__fees_amount
+msgid "Fees Amount"
+msgstr "Monto de Honorarios"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__fija_ids
+msgid "Fija"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__file_name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__name
+msgid "File Name"
+msgstr "Nombre de archivo"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Firma"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__rate_selection__fixed
+msgid "Fixed"
+msgstr "Fijo"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__loan_method__flat
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_calc__method__flat
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_type__method__flat
+msgid "Flat"
+msgstr "Plana"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__rate_selection__floating
+msgid "Floating"
+msgstr "Flotante"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Seguidores (Canales)"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Empresas)"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__forma_trabajo_extranjero
+msgid "Forma trabajada en el extranjero"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__fully_paid
+msgid "Fully Paid"
+msgstr "Totalmente pagado"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "GRAN TOTAL"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.ui.menu,name:rrhh.main_menu_general
+msgid "General"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_wizard_form
+msgid "Generar"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_wizard_form
+msgid "Generar PDF"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_hr_payslip_employees
+msgid "Generate payslips for all selected employees"
+msgstr "Generar las nóminas para todos los empleados seleccionados"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "HORAS TRABAJADAS"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_hr_work_entry_type
+msgid "HR Work Entry Type"
+msgstr "Tipo de Entrada de Trabajo RH"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Hombre"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_15
+msgid "Horas Extras Dobles"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_14
+msgid "Horas Extras Simple"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__horas_extras_ids
+msgid "Horas extras"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category__id
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__id
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__id
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__id
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_document__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__id
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__id
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_informe_empleador__id
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_libro_salarios__id
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_planilla_pdf__id
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_recibo__id
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_report_loan_contract__id
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_report_loan_summary__id
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__id
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__id
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__id
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_libro_salarios__id
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__id
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__id
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__id
+#: model:ir.model.fields,field_description:rrhh.field_wizard_loan__id
+msgid "ID"
+msgstr "ID (identificación)"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__igss_ids
+msgid "IGGS"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__igss
+#: model_terms:ir.ui.view,arch_db:rrhh.view_employee_form
+msgid "IGSS"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_10
+msgid "IGSS Laboral (4.83%)"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_11
+msgid "IGSS Patronal (12.67%)"
+msgstr "Patronal del IGSS (12,67%)"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__irtra
+msgid "IRTRA"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__isr_ids
+msgid "ISR"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.hr_contract_deduction_discount
+msgid "ISR Asalariados"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__identificacion_tipo_planilla
+msgid "Identificacion de tipo de planilla"
+msgstr "Identificación del tipo de planilla"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__identificacion_tipo_planilla
+msgid "Identificación tipo de planilla"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__idioma
+msgid "Idioma"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_loan_application__message_needaction
+#: model:ir.model.fields,help:rrhh.field_loan_application__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Si está marcado, hay nuevos mensajes que requieren su atención."
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_loan_application__message_has_error
+#: model:ir.model.fields,help:rrhh.field_loan_application__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si estámarcado, algunos mensajes tienen error de envío."
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_hr_payslip_form_inherit
+msgid "Imprimir Recibo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_adjustment__operation__increase
+msgid "Increase"
+msgstr "Incrementar"
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_06
+msgid "Indemnizacion (9.72%)"
+msgstr "Indemnización (9,72%)"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_employee_form
+msgid "Información Laboral"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__initial_term_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__initial_disc_date
+msgid "Initial term date"
+msgstr "Fecha del primer cobro"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_advance_payment_form
+msgid "Installment"
+msgstr "Cuota"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__installment_start_day
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Installment Start Day"
+msgstr "Día de inicio de plazos"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__interest
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__interest_amount
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__interest
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__interest
+msgid "Interest"
+msgstr "Interés"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__interest_acc_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__interest_acc_id
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Interest Account"
+msgstr "Cuenta de intereses"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_type_form
+msgid "Interest History"
+msgstr "Historial de intereses"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__interest_rate
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_calc_form
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "Interest Rate"
+msgstr "Tasa de interés"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_interest_rate_history
+#: model:ir.model,name:rrhh.model_interest_rate_history
+#: model_terms:ir.ui.view,arch_db:rrhh.interest_rate_history_form
+#: model_terms:ir.ui.view,arch_db:rrhh.interest_rate_history_tree
+msgid "Interest Rate History"
+msgstr "Historial de tasas de interés"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_is_follower
+msgid "Is Follower"
+msgstr "Es un seguidor"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_email_template_preview__is_loan_template
+#: model:ir.model.fields,field_description:rrhh.field_mail_template__is_loan_template
+msgid "Is Loan template"
+msgstr "Es plantilla de préstamo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__jefe_recursos_humanos_id
+msgid "Jefe de recursos humanos"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__job_id
+msgid "Job Position"
+msgstr "Puesto de trabajo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__jornada_trabajo
+msgid "Jornada de Trabajo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__journal_id
+msgid "Journal"
+msgstr "Diario"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_payslip__payment_move_ids
+msgid "Journal Entries"
+msgstr "Asientos contables"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "LIBRO DE SALARIOS PARA TRABAJADORES PERMANENTES"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_contract
+msgid "LOAN AGREEMENT"
+msgstr "ACUERDO DE PRÉSTAMO"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category____last_update
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction____last_update
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment____last_update
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line____last_update
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_application____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_document____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting____last_update
+#: model:ir.model.fields,field_description:rrhh.field_loan_type____last_update
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_informe_empleador____last_update
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_libro_salarios____last_update
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_planilla_pdf____last_update
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_recibo____last_update
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_report_loan_contract____last_update
+#: model:ir.model.fields,field_description:rrhh.field_report_rrhh_report_loan_summary____last_update
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo____last_update
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard____last_update
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador____last_update
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_libro_salarios____last_update
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla____last_update
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna____last_update
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard____last_update
+#: model:ir.model.fields,field_description:rrhh.field_wizard_loan____last_update
+msgid "Last Modified on"
+msgstr "Última modificación en"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_document__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_libro_salarios__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__write_uid
+#: model:ir.model.fields,field_description:rrhh.field_wizard_loan__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category__write_date
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__write_date
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__write_date
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__write_date
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_document__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__write_date
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__write_date
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__write_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__write_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__write_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_libro_salarios__write_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__write_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__write_date
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__write_date
+#: model:ir.model.fields,field_description:rrhh.field_wizard_loan__write_date
+msgid "Last Updated on"
+msgstr "Última actualización en"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_company_form
+msgid "Libro de salarios"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Liquido a Recibir"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.hr_rule_loan_emi_dec
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__loan_id
+#: model:ir.ui.menu,name:rrhh.menu_loan
+msgid "Loan"
+msgstr "Préstamo"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_adjustment
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__loan_adjustment_id
+#: model:ir.ui.menu,name:rrhh.menu_loan_payment
+msgid "Loan Adjustment"
+msgstr "Ajuste de préstamo"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_adjustment_line
+msgid "Loan Adjustment Line"
+msgstr "Línea de ajuste de préstamo"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_advance_payment
+#: model:ir.model,name:rrhh.model_loan_advance_payment_line
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_advance_payment_form
+msgid "Loan Advance Payment"
+msgstr "Pago anticipado de préstamo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__loan_amount
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_calc_form
+msgid "Loan Amount"
+msgstr "Monto del préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_adjustment.py:0
+#: model:ir.actions.act_window,name:rrhh.action_loan_application
+#: model:ir.model,name:rrhh.model_loan_application
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__loan_app_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__loan_app_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__loan_app_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__loan_app_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__loan_app_id
+#: model:ir.ui.menu,name:rrhh.menu_loan_application_draft
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_tree
+#, python-format
+msgid "Loan Application"
+msgstr "Solicitud de préstamo"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_application_document
+msgid "Loan Application Document"
+msgstr "Documento de solicitud de préstamo"
+
+#. module: rrhh
+#: model:mail.template,subject:rrhh.email_template_for_apporve_loan
+msgid "Loan Approved"
+msgstr "Préstamo aprobado"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_calc
+msgid "Loan Calc"
+msgstr "Cálculo del Préstamo"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_calc_line
+msgid "Loan Calc Line"
+msgstr "Cálculo de linea de préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#: model:ir.actions.act_window,name:rrhh.action_loan_calculator
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__loan_calc_id
+#: model:ir.ui.menu,name:rrhh.menu_loan_calculator
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_calc_form
+#, python-format
+msgid "Loan Calculator"
+msgstr "Calculadora de préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Loan Cancel"
+msgstr "Cancelación de préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#: model:mail.template,subject:rrhh.email_template_for_cancel_loan
+#, python-format
+msgid "Loan Cancelled"
+msgstr "Préstamo cancelado"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Loan Close"
+msgstr "Préstamo Cerrado"
+
+#. module: rrhh
+#: model:mail.template,subject:rrhh.email_template_loan_close
+msgid "Loan Close Email"
+msgstr "Correo electrónico para cierre de préstamo"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Loan Disbursement"
+msgstr "Desembolso de préstamo"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_document
+msgid "Loan Document"
+msgstr "Documento de préstamo"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_loan_document
+#: model:ir.ui.menu,name:rrhh.menu_loan_document
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_document_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_document_tree
+msgid "Loan Documents"
+msgstr "Documentos de préstamo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_payslip__loan_paymet_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.view_hr_payslip_form_aces
+msgid "Loan EMI"
+msgstr "Cuota mensual nivelada"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#: model:mail.template,subject:rrhh.email_template_for_paid_loan
+#, python-format
+msgid "Loan Paid"
+msgstr "Préstamo pagado"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_payment
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__loan_payment_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+#: model_terms:ir.ui.view,arch_db:rrhh.view_hr_payslip_form_aces
+msgid "Loan Payment"
+msgstr "Pago de préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#: model:ir.model,name:rrhh.model_loan_prepayment
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_prepayment_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_prepayment_tree_view
+#, python-format
+msgid "Loan Prepayment"
+msgstr "Prepago del préstamo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__loan_principal_acc_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__loan_principal_acc_id
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Loan Principal Account"
+msgstr "Cuenta de Capital del préstamo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__loan_purpose
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Loan Purpose"
+msgstr "Propósito del préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#: model_terms:ir.ui.view,arch_db:rrhh.wizard_loan_form_view
+#, python-format
+msgid "Loan Reject"
+msgstr "Rechazo de préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#: model:mail.template,subject:rrhh.email_template_for_reject_loan
+#, python-format
+msgid "Loan Rejected"
+msgstr "Préstamo rechazado"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_loan_setting_config
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Loan Setting"
+msgstr "Configuración de préstamo"
+
+#. module: rrhh
+#: model:ir.ui.menu,name:rrhh.menu_main_laon_setting
+msgid "Loan Settings"
+msgstr "Configuraciónes de préstamo"
+
+#. module: rrhh
+#: model:ir.actions.report,name:rrhh.loan_summary_report
+#: model:mail.template,report_name:rrhh.email_template_for_new_loan_emi
+#: model:mail.template,report_name:rrhh.email_template_for_new_loan_rate
+msgid "Loan Summary"
+msgstr "Resumen del préstamo"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.aces_mail_template_filter
+msgid "Loan Template"
+msgstr "Plantilla de préstamo"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_loan_type
+#: model:ir.model,name:rrhh.model_loan_type
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__loan_type_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__loan_type_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__loan_type_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__loan_calc_line_ids
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__loan_type_id
+#: model:ir.ui.menu,name:rrhh.menu_loan_type
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_type_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_type_tree
+msgid "Loan Type"
+msgstr "Tipo de préstamo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__loan_type_doc_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Loan Type Document"
+msgstr "Documento de tipo de préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/wizard/loan_calc.py:0
+#, python-format
+msgid "Loan amount exceed the limit %d."
+msgstr "El monto del préstamo excede el límite %d."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_payment.py:0
+#, python-format
+msgid "Loan application is not approved."
+msgstr "La solicitud de préstamo no ha sido aprobada."
+
+#. module: rrhh
+#: model:ir.model.constraint,message:rrhh.constraint_loan_application_loan_id_uniq
+msgid "Loan should be unique."
+msgstr "El préstamo debe ser único."
+
+#. module: rrhh
+#: code:addons/rrhh/wizard/loan_calc.py:0
+#, python-format
+msgid "Loan term exceed the limit %d."
+msgstr "El plazo del préstamo supera el límite %d."
+
+#. module: rrhh
+#: code:addons/rrhh/wizard/loan_calc.py:0
+#, python-format
+msgid "Loan term limit should be greater then or equal to then %d."
+msgstr "El límite de plazo del préstamo debe ser mayor o igual a %d."
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_adjustment_form_view
+msgid "Loans"
+msgstr "Préstamos"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.aces_action_mail_template
+msgid "Mail Template"
+msgstr "Plantilla de correo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Adjuntos principales"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__marca
+msgid "Marca"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__marital
+msgid "Marital Status"
+msgstr "Estado civil"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__maximum_term
+msgid "Max Term (In Months)"
+msgstr "Plazo máximo (en meses)"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__maximum_amount
+msgid "Maximum Amount"
+msgstr "Importe máximo"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_type.py:0
+#, python-format
+msgid "Maximum amount should be greater then minimum amount."
+msgstr "El monto máximo debe ser mayor que la cantidad mínima."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_type.py:0
+#, python-format
+msgid "Maximum term should be greater then minimum term."
+msgstr "El plazo máximo debe ser mayor que el plazo mínimo."
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__periodo_planilla__m
+msgid "Mensual"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_has_error
+msgid "Message Delivery error"
+msgstr "Error de Envío de Mensaje"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_ids
+msgid "Messages"
+msgstr "Mensajes"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__loan_method
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__method
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__method
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__method
+msgid "Method"
+msgstr "Método"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__minimum_term
+msgid "Min Term (In Months)"
+msgstr "Plazo mínimo (en meses)"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__minimum_amount
+msgid "Minimum Amount"
+msgstr "Monto Mínimo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__other_fee
+msgid "Miscellaneous Fee"
+msgstr "Tarifa miscelánea"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__monthly_amount
+msgid "Monthly Amount"
+msgstr "Monto Mensual"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "Monthly EMI"
+msgstr "Cuota Mensual"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__motivo_finalizacion
+msgid "Motivo de finalizacion"
+msgstr "Motivo de finalización"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__finalizacion_laboral_extranjero
+msgid "Motivo de finalización de la relación laboral en el extranjero"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_contract__motivo_terminacion
+msgid "Motivo de terminacion"
+msgstr "Motivo de terminación"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Mujer"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__nit
+msgid "NIT"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__origen_compania__nacional
+msgid "Nacional"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__origen_compania
+msgid "Nacional o Extranjero"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Nacionalidad"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_applicant_category__name
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__name
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__loan_type_doc_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_document__name
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__name
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "Name:"
+msgstr "Nombre:"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "New"
+msgstr "Nuevo"
+
+#. module: rrhh
+#: model:mail.template,subject:rrhh.email_template_for_loan_manager
+msgid "New Loan Application For Approve"
+msgstr "Nueva solicitud de préstamo para aprobación"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_advance_payment.py:0
+#: code:addons/rrhh/models/loan_prepayment.py:0
+#, python-format
+msgid "New Loan EMI"
+msgstr "Nueva cuota nivelada de préstamo"
+
+#. module: rrhh
+#: model:mail.template,subject:rrhh.email_template_for_new_loan_emi
+msgid "New Loan EMI - Based On Extra Amount"
+msgstr "Nueva Cuota nivelada de prestamo - basado en monto adicional"
+
+#. module: rrhh
+#: model:mail.template,subject:rrhh.email_template_for_new_loan_rate
+msgid "New Loan EMI - Based On Rate"
+msgstr "Nueva cuota nivelada de préstamo - basado en la tasa"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__new_rate
+msgid "New Rate"
+msgstr "Nueva tasa"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_adjustment.py:0
+#, python-format
+msgid "New rate number should be positive."
+msgstr "El nuevo número tasa debería ser positivo."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__nivel_academico
+msgid "Nivel Academico"
+msgstr "Nivel Académico"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__contabilidad_completa__no
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__contratar_personal__no
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__rango_ingresos__no
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__sindicato__no
+msgid "No"
+msgstr ""
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_adjustment.py:0
+#, python-format
+msgid "No loan application found."
+msgstr "No se encontró ninguna solicitud de préstamo."
+
+#. module: rrhh
+#: code:addons/rrhh/models/employee_payslip_payment.py:0
+#, python-format
+msgid "No payment lines found."
+msgstr "No se han encontrado líneas de pago."
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "No."
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "No. DPI ó permiso de Trabajo."
+msgstr "No. DPI o permiso de trabajo."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__no_of_installment
+msgid "No. Of Installment"
+msgstr "No. de cuotas"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "No. de afiliación al IGSS."
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "No. de orden"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__nombre
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla__name
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__name
+msgid "Nombre"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_informe_empleador__name
+msgid "Nombre archivo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__nombre_contacto
+msgid "Nombre contacto"
+msgstr "Nombre de contacto"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Nombre de empleado"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__nombre_centro_trabajo
+msgid "Nombre del centro de trabajo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__nombre_contacto
+msgid "Nombre del contacto en centro de trabajo"
+msgstr "Nombre del contacto en el centro de trabajo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__nombre_tipo_planilla
+msgid "Nombre del tipo de planilla"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Nombre del trabajador"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__nombre_tipo_planilla
+msgid "Nombre tipo de planilla"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__nomenclatura
+msgid "Nomenclatura"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_account_payment__nomina_id
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__nomina_id
+msgid "Nomina"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__clase_planilla__n
+msgid "Normal"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_wizard_loan__reason
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Note"
+msgstr "Nota"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Número de acciones"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_has_error_counter
+msgid "Number of errors"
+msgstr "Número de errores"
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_loan_application__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Número de mensajes que requieren una acción"
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_loan_application__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensajes con error de envío"
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_loan_application__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Número de mensajes no leidos"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__numero_liquidacion
+msgid "Numero de liquidacion"
+msgstr "Numero de liquidación"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__numero_horas_extras_ids
+msgid "Numero horas extras"
+msgstr "Números horas extras"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__numero_liquidacion
+msgid "Numero o identificacion de liquidacion"
+msgstr "Numero o identificación de liquidación"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__numero_patronal
+msgid "Numero patronal"
+msgstr "Número patronal"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__numero_nota_cargo
+msgid "Número nota de cargo"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Observaciones"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Ocupación"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__ocupacion_grupo
+msgid "Ocupación grupo"
+msgstr "Grupo de ocupación"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__operation
+msgid "Operation"
+msgstr "Operación"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__ordinarias_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Ordinarias"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__ordinario_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Ordinario"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__original_due_date
+msgid "Original Due Date"
+msgstr "Fecha de vencimiento original"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__other_fee_acc_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__other_fee_acc_id
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Other Fee Account"
+msgstr "Cuenta de otros honorarios"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Otras deducciones"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_21
+msgid "Otros Descuentos"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__otro_salario_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Otros salarios"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_contract
+msgid "Page:"
+msgstr "Página:"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__hr_payslip__state__paid
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_payment__state__paid
+msgid "Paid"
+msgstr "Pagado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__total_paid_amt
+msgid "Paid Amount"
+msgstr "Importe pagado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__pais_id
+msgid "Pais"
+msgstr "País"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__pais_origen
+msgid "Pais Origen"
+msgstr "País Origen"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__pais_trabajo_extranjero_id
+msgid "Pais trabajado en el extranjero"
+msgstr "País de trabajo en el extranjero"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_employee_form
+msgid "Pais..."
+msgstr "País..."
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_company_form
+msgid "Patrono"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_hr_payslip
+msgid "Pay Slip"
+msgstr "Nómina"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_payslip__pay_amount
+msgid "Payable Amount"
+msgstr "Monto a pagar"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__payment_date
+msgid "Payment Date"
+msgstr "Fecha de Pago"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__journal_id
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__journal_id
+msgid "Payment Journal"
+msgstr "Diario de Pago"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment__emp_payslip_payment_lines
+msgid "Payment Line"
+msgstr "Linea de pago"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__loan_adjustment_ids
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment__lap_line_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.emp_payslip_payment_form_view
+msgid "Payment Lines"
+msgstr "Lineas de Pago"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__payment_start_day
+msgid "Payment Start Day"
+msgstr "Día de descuento"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_account_payment
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Payments"
+msgstr "Pagos"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__payslip_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__payslip_id
+msgid "Payslip"
+msgstr "Nominas"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_emp_payslip_payment
+#: model:ir.actions.act_window,name:rrhh.action_wizard_payslip_payment
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__emp_payslip_payment_id
+#: model_terms:ir.ui.view,arch_db:rrhh.inherit_view_hr_payslip_form
+msgid "Payslip Payment"
+msgstr "Pago de Nominas"
+
+#. module: rrhh
+#: code:addons/rrhh/models/employee_payslip_payment.py:0
+#, python-format
+msgid ""
+"Payslip Salary Journal \"%s\" should be configured Credit and Debit "
+"Account.!"
+msgstr ""
+"El Diario de la nomina \"% s\" debe tener configurada una cuenta de crédito "
+"y débito.!"
+
+#. module: rrhh
+#: code:addons/rrhh/models/employee_payslip_payment.py:0
+#, python-format
+msgid "Payslip due amount should be positve."
+msgstr "El monto adeudado del recibo de pago debe ser positivo."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__payslip_run_id
+msgid "Payslip run"
+msgstr "Ejecutar nómina"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__periodo_planilla
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__periodo_planilla
+msgid "Periodo de planilla"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Periodo de trabajo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__hr_employee__condicion_laboral__p
+msgid "Permanente"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__permiso_trabajo
+msgid "Permiso de Trabajo"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_contract
+msgid "Phone:"
+msgstr "Teléfono:"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_planilla
+#: model:ir.actions.act_window,name:rrhh.action_planilla_wizard
+#: model:ir.model,name:rrhh.model_rrhh_planilla
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__planilla_id
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_wizard__planilla_id
+#: model:ir.ui.menu,name:rrhh.menu_planilla
+msgid "Planilla"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.actions.report,name:rrhh.action_planilla_pdf
+msgid "Planilla PDF"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_form
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_tree
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_wizard_form
+msgid "Planillas"
+msgstr ""
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Please Configure Outgoing Mail Server.- %s"
+msgstr "Configure el servidor de correo saliente.- %s"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Please Configure the loan Setting for account details."
+msgstr ""
+"Por favor configure los detalles de contabilidad en los Ajustes de Préstamo."
+
+#. module: rrhh
+#: code:addons/rrhh/models/employee_payslip_payment.py:0
+#, python-format
+msgid "Please Configured Payment Journal Credit and Debit Account!"
+msgstr "¡Configure la cuenta de débito y crédito del diario de pagos!"
+
+#. module: rrhh
+#: code:addons/rrhh/models/employee_payslip_payment.py:0
+#, python-format
+msgid "Please configured payment journal in payment lines."
+msgstr "Configure el diario de pagos en las líneas de pago."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Please enter approved loan amount."
+msgstr "Introduzca el importe del préstamo aprobado."
+
+#. module: rrhh
+#: code:addons/rrhh/models/employee_payslip_payment.py:0
+#, python-format
+msgid "Please enter payslip paid amount."
+msgstr "Ingrese el monto pagado del recibo de pago."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Please enter proper disburse loan amount."
+msgstr "Por favor ingrese el monto de desembolso adecuado del prestamo."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_type.py:0
+#, python-format
+msgid "Please enter proper value."
+msgstr "Introduzca el valor adecuado."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Please enter requested loan amount."
+msgstr "Introduzca el importe del préstamo solicitado."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_advance_payment.py:0
+#: code:addons/rrhh/models/loan_prepayment.py:0
+#, python-format
+msgid "Please enter the amount greater than zero"
+msgstr "Introduzca el importe mayor que cero"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_advance_payment.py:0
+#: code:addons/rrhh/models/loan_prepayment.py:0
+#, python-format
+msgid "Please enter the amount less than %s"
+msgstr "Introduzca el importe inferior a %s"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Please enter the approved loan amount."
+msgstr "Introduzca el importe del préstamo aprobado."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Please enter the requested loan amount."
+msgstr "Introduzca el importe del préstamo solicitado."
+
+#. module: rrhh
+#: model:ir.model.constraint,message:rrhh.constraint_loan_prepayment_cheque_no_uniq
+msgid "Please enter the unique check number."
+msgstr "Introduzca el número de cheque único."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_advance_payment.py:0
+#: code:addons/rrhh/models/loan_prepayment.py:0
+#, python-format
+msgid "Please select bank account and customer account."
+msgstr "Seleccione cuenta bancaria y cuenta de cliente."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_payment.py:0
+#, python-format
+msgid "Please select the due date."
+msgstr "Seleccione la fecha de vencimiento."
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_prepayment_form_view
+msgid "Post"
+msgstr "Publicación"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_prepayment__state__post
+msgid "Posted"
+msgstr "Publicado"
+
+#. module: rrhh
+#: model:ir.actions.act_window,name:rrhh.action_loan_advance_payment
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__extra
+#: model:ir.ui.menu,name:rrhh.main_menu_loan_prepayment
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Pre-Payment"
+msgstr "Prepago"
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_19
+msgid "Prestamos"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_advance_payment_form
+msgid "Preview Payments"
+msgstr "Vista previa de pagos"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__primer_apellido
+msgid "Primer apellido"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__primer_nombre
+msgid "Primer nombre"
+msgstr "Nombre"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__principal
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__principal_amount
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__principal
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__principal
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_summary
+msgid "Principal"
+msgstr "Capital"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_calc_form
+msgid "Proceed"
+msgstr "Proceder"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__tipo_planilla__0
+msgid "Produccion"
+msgstr "Producción"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__profesion
+msgid "Profesion"
+msgstr "Profesión"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__tipo_planilla__1
+msgid "Pruebas"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__pueblo_pertenencia
+msgid "Pueblo de pertenencia"
+msgstr ""
+
+#. module: rrhh
+#: model:res.groups,name:rrhh.group_payslip_cancel
+msgid "Puede cancelar planillas"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "Puesto"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "RECIBI CONFORME: _________________________"
+msgstr "RECIBI CONFORME: ____________"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_company_form
+msgid "RRHH"
+msgstr "Planilla y recursos humanos exetcsoluciona"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__rango_ingresos
+msgid "Rango ingresos anual"
+msgstr "Rango anual de ingreso"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_interest_rate_history__rate
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment__rate
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__rate
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__rate
+msgid "Rate"
+msgstr "Tasa"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__rate_selection
+msgid "Rate Selection"
+msgstr "Selección de tarifas"
+
+#. module: rrhh
+#: model:ir.actions.report,name:rrhh.custom_payslip_report
+msgid "Recibo de Pago a Empleados"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__retribucion_comisiones_ids
+msgid "Redistribucion de comisiones"
+msgstr "Redistribución de comisiones"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__loan_method__reducing
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_calc__method__reducing
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_type__method__reducing
+msgid "Reducing"
+msgstr "Reducir"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_emp_payslip_payment_line__number
+msgid "Reference"
+msgstr "Referencia"
+
+#. module: rrhh
+#: code:addons/rrhh/models/hr_payroll.py:0
+#, python-format
+msgid "Refund: "
+msgstr "Devolución: "
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__regla_id
+msgid "Reglas"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Reject"
+msgstr "Rechazar"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__rejected
+msgid "Rejected"
+msgstr "Rechazado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__reject_reason
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Rejection Reason"
+msgstr "Motivo de rechazo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__total_remaining_amt
+msgid "Remaining Amount"
+msgstr "Importe restante"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__hr_contract__motivo_terminacion__reuncia
+msgid "Renuncia"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_report_rrhh_recibo
+msgid "Repote recibo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__representante_legal_id
+msgid "Representante legal"
+msgstr ""
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Request amount exceed the limit %d."
+msgstr "El importe de la solicitud excede el límite %d."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Request amount you entered is lower than the minimum amount %d."
+msgstr "El importe de solicitud introducido es inferior al importe mínimo %d."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__requested_loan_amt
+msgid "Requested Loan Amount"
+msgstr "Monto solicitado del préstamo"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__reset
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application_document__state__reset
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Reset"
+msgstr "Restablecer"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__retribucion_vacaciones_ids
+msgid "Retribucion por vacaciones"
+msgstr "Retribución por vacaciones"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__indemnizacion_ids
+msgid "Retribución por Indemnización"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__return_count
+msgid "Return Count"
+msgstr "Recuento de devoluciones"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "SALARIO DEVENGADO"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "SALARIO TOTAL"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Error de entrega de SMS"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__salario_ids
+msgid "Salario"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_16
+msgid "Salario Retro"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Salario en Quetzales"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__salario_promedio_ids
+msgid "Salario promedio"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_hr_salary_rule
+msgid "Salary Rule"
+msgstr "Regla de Salario"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.interest_rate_history_form
+msgid "Save"
+msgstr "Guardar"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.aces_mail_template_filter
+msgid "Search Mial Template"
+msgstr "Buscar plantilla de email"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__sequence
+msgid "Secuencia"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__segundo_apellido
+msgid "Segundo apellido"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__segundo_nombre
+msgid "Segundo nombre"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_rrhh_planilla_columna__sumar
+msgid ""
+"Seleccionar si se desea que se tome en cuenta en la suma del liquido a "
+"recibir."
+msgstr ""
+"Seleccionar si se desea que se tome en cuenta en la suma del líquido a "
+"recibir."
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__periodo_planilla__s
+msgid "Semanal"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Send For Approval"
+msgstr "Enviar para aprobación"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__hr_employee__marital__separado
+msgid "Separado(a)"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__septimos_asuetos_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Septimos y asuetos"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_setting_form_view
+msgid "Service Charge Account"
+msgstr "Cuenta de cargo por servicio"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__service_charges
+msgid "Service Charges"
+msgstr "Cargos por servicio"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__service_charges_acc_id
+#: model:ir.model.fields,field_description:rrhh.field_loan_setting__service_charges_acc_id
+msgid "Service Charges Account"
+msgstr "Cuenta de cargos por servicio"
+
+#. module: rrhh
+#: model:ir.ui.menu,name:rrhh.menu_main_setting
+msgid "Settings"
+msgstr "Configuración"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Sexo"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__contabilidad_completa__si
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__contratar_personal__si
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__rango_ingresos__si
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__sindicato__si
+msgid "Si"
+msgstr "Sí"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_contract__contract_deduction_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.hr_contract_view_form
+msgid "Simple Deductions"
+msgstr "Deducciones Recurrentes Simples"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__tipo_afiliados__s
+msgid "Sin IVS"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__res_company__clase_planilla__v
+msgid "Sin movimiento"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__state
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__state
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__state
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__state
+msgid "State"
+msgstr "Estado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_payslip__state
+msgid "Status"
+msgstr "Estado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__sub_actividad_economica
+msgid "Sub actividad económica"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_01
+msgid "Sueldo Base"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_planilla_columna__sumar
+msgid "Sumar en liquido a recibir"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_contract
+msgid "TIN:"
+msgstr "NIT:"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "TOTAL DEDUCCIONES:"
+msgstr "DEDUCCIONES TOTALES:"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "TOTAL DEVENGADO:"
+msgstr "DEVENGADO TOTAL:"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.planilla_pdf
+msgid "TOTALES"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__tamanio_empresa_ventas
+msgid "Tamaño de de empresa por ventas anuales"
+msgstr "Tamaño de empresa por ventas anuales"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__tamanio_empresa_trabajadores
+msgid "Tamaño de empresa según cantidad de Trabajadores"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__telefonos
+msgid "Telefonos (separados por guiones o diagonales)"
+msgstr "Teléfonos (separados por guiones o diagonales)"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__telefono
+msgid "Teléfono"
+msgstr "Phone"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__template_id
+#: model:ir.ui.menu,name:rrhh.menu_loan_mail_tempalte1
+msgid "Template"
+msgstr "Plantilla"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__hr_employee__condicion_laboral__t
+msgid "Temporal"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_contract__temporalidad_contrato
+msgid "Teporalidad del contrato"
+msgstr "Temporalidad del contrato"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_adjustment_line__term
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__term
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__term
+msgid "Term"
+msgstr "Plazo"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_type__term_condition
+msgid "Terms and Conditions"
+msgstr "Términos y condiciones"
+
+#. module: rrhh
+#: code:addons/rrhh/wizard/loan_calc.py:0
+#, python-format
+msgid "The amount you entered is lower than the minimum amount %d."
+msgstr "El monto que ha introducido es inferior al monto mínimo %d."
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__tipo_afiliados
+msgid "Tipo de afiliado"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__tipo_afiliados
+msgid "Tipo de afiliados"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__tipo_liquidacion
+msgid "Tipo de liquidación"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__tipo_planilla
+msgid "Tipo de planilla"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_rrhh_igss_wizard__tipo_planilla_liquidacion
+msgid "Tipo de planilla de liquidación"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__documento_identificacion
+msgid "Tipo documento identificacion"
+msgstr "Tipo documento identificación"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.view_company_form
+msgid "Tipos de planilla"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_advance_payment_line__total
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__amount_total
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc__total_amount
+#: model:ir.model.fields,field_description:rrhh.field_loan_calc_line__total
+#: model:ir.model.fields,field_description:rrhh.field_loan_payment__total
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_calc_form
+msgid "Total"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__total_interest_amt
+msgid "Total Interest"
+msgstr "Interés total"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__total_pre_payment
+msgid "Total Pre-Payment"
+msgstr "Prepago total"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__total_principal_amt
+msgid "Total Principal"
+msgstr "Total Capital"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_prepayment__type
+msgid "Type"
+msgstr "Tipo"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__hr_employee__marital__unido
+msgid "Unido(a)"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_unread
+msgid "Unread Messages"
+msgstr "Mensajes no leídos"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Contador de mensajes sin leer"
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_13
+#: model:ir.model.fields,field_description:rrhh.field_res_company__vacaciones_ids
+#: model_terms:ir.ui.view,arch_db:rrhh.libro_salarios
+msgid "Vacaciones"
+msgstr ""
+
+#. module: rrhh
+#: model:hr.salary.rule,name:rrhh.HrSalaryRule_05
+msgid "Vacaciones (5.833%)"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__contract_id
+#: model:ir.model.fields,field_description:rrhh.field_discount_deduction__valid_until
+msgid "Valid Until"
+msgstr "Válido Hasta"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "Validate the document request"
+msgstr "Validar la solicitud de documento"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__variable_ids
+msgid "Variable"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_employee__vecindad_dpi
+msgid "Vecindad DPI"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application_document__state__verified
+msgid "Verified"
+msgstr "Verificado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__verified_date
+msgid "Verified Date"
+msgstr "Fecha verificada"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__verified
+msgid "Verified Document"
+msgstr "Documento verificado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application_document__verified_user_id
+msgid "Verified User"
+msgstr "Usuario verificado"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__version_mensaje
+msgid "Version del mensaje"
+msgstr "Versión del mensaje"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__viaticos_ids
+msgid "Viaticos"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_hr_contract__wage
+msgid "Wage"
+msgstr "Salario"
+
+#. module: rrhh
+#: model:ir.model.fields.selection,name:rrhh.selection__loan_application__state__approve
+msgid "Waiting For Approval"
+msgstr "A la espera de aprobación"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_loan_application__website_message_ids
+msgid "Website Messages"
+msgstr "Mensajes del sitio web"
+
+#. module: rrhh
+#: model:ir.model.fields,help:rrhh.field_loan_application__website_message_ids
+msgid "Website communication history"
+msgstr "Historial de comunicaciones del sitio web"
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_loan_contract
+msgid "Website:"
+msgstr "Sitio web:"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_wizard_loan
+msgid "Wizard Loan"
+msgstr "Asistente de Préstamo"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_rrhh_planilla_wizard
+msgid "Wizard de planilla"
+msgstr "Asistente de Planilla"
+
+#. module: rrhh
+#: code:addons/rrhh/wizard/loan_calc.py:0
+#, python-format
+msgid "You can't create the payments because loan still not approved."
+msgstr "No puede crear los pagos porque el préstamo aún no está aprobado."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "You can't delete Loan."
+msgstr "No puede eliminar el Préstamo."
+
+#. module: rrhh
+#: code:addons/rrhh/report/report_loan_contract.py:0
+#, python-format
+msgid "You can't print the contract before the loan is approved"
+msgstr "No puede imprimir el contrato antes de que se apruebe el préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/report/report_summary.py:0
+#, python-format
+msgid "You can't print the summary before the loan is approved"
+msgstr "No puede imprimir el resumen antes de que se apruebe el préstamo"
+
+#. module: rrhh
+#: code:addons/rrhh/wizard/loan_calc.py:0
+#, python-format
+msgid "You must enter the term for loan."
+msgstr "Debe introducir el plazo para el préstamo."
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "You must upload the document for %s."
+msgstr "Debe cargar el documento para %s."
+
+#. module: rrhh
+#: code:addons/rrhh/report/report_loan_contract.py:0
+#, python-format
+msgid "You not allow to print the contract with zero loan amount"
+msgstr "No se permite imprimir el contrato con el monto de préstamo cero"
+
+#. module: rrhh
+#: code:addons/rrhh/report/report_summary.py:0
+#, python-format
+msgid "You not allow to print the summary with zero loan amount"
+msgstr "No se permite imprimir el resumen con el monto de préstamo cero"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_application.py:0
+#, python-format
+msgid "Your loan is paid for amount %d"
+msgstr "Su préstamo se paga por el monto %d"
+
+#. module: rrhh
+#: code:addons/rrhh/models/loan_advance_payment.py:0
+#: code:addons/rrhh/models/loan_prepayment.py:0
+#, python-format
+msgid "Your new emi is calculated"
+msgstr "Tu nueva cuota nivelada esta calculada"
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company_centro_trabajo__zona
+msgid "Zona"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__zona_centro_trabajo
+msgid "Zona donde se ubica el centro de trabajo"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.report_custom_payslip_temp_document
+msgid "[Monto]"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model.fields,field_description:rrhh.field_res_company__correo_electronico
+msgid "correo_electronico"
+msgstr "correo_electrónico"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_discount_deduction
+msgid "discount.deduction"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_emp_payslip_payment_line
+msgid "employee payslip payment line"
+msgstr "línea de pago de la nómina del empleado"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_loan_setting
+msgid "loan.setting"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.emp_payslip_payment_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.interest_rate_history_form
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_adjustment_form_view
+#: model_terms:ir.ui.view,arch_db:rrhh.view_planilla_wizard_form
+#: model_terms:ir.ui.view,arch_db:rrhh.wizard_loan_form_view
+msgid "or"
+msgstr "o"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_report_rrhh_informe_empleador
+msgid "report.rrhh.informe_empleador"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_report_rrhh_libro_salarios
+msgid "report.rrhh.libro_salarios"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_report_rrhh_planilla_pdf
+msgid "report.rrhh.planilla_pdf"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_report_rrhh_report_loan_contract
+msgid "report.rrhh.report_loan_contract"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_report_rrhh_report_loan_summary
+msgid "report.rrhh.report_loan_summary"
+msgstr ""
+
+#. module: rrhh
+#: model_terms:ir.ui.view,arch_db:rrhh.loan_application_form
+msgid "reset the document request"
+msgstr "restablecer la solicitud de documento"
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_rrhh_igss_wizard
+msgid "rrhh.igss.wizard"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_rrhh_informe_empleador
+msgid "rrhh.informe_empleador"
+msgstr ""
+
+#. module: rrhh
+#: model:ir.model,name:rrhh.model_rrhh_libro_salarios
+msgid "rrhh.libro_salarios"
+msgstr ""

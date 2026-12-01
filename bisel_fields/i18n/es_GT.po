@@ -1,0 +1,807 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* bisel_fields
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-05-18 06:16+0000\n"
+"PO-Revision-Date: 2023-05-18 00:20-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_GT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.3.1\n"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__10_2
+msgid "10.2 pt"
+msgstr "10,2 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__12_5
+msgid "12.5 pt"
+msgstr "12,5 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__12_8
+msgid "12.8 pt"
+msgstr "12,8 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__14
+msgid "14 pt"
+msgstr "14 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__5_5
+msgid "5.5 pt"
+msgstr "5,5 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__6_35
+msgid "6.35 pt"
+msgstr "6,35 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__7_19
+msgid "7.19 pt"
+msgstr "7,19 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__7_22
+msgid "7.22 pt"
+msgstr "7,22 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__7_5
+msgid "7.5 pt"
+msgstr "7,5 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__8
+msgid "8 pt"
+msgstr "8 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__font_size__8_8
+msgid "8.8 pt"
+msgstr "8,8 puntos"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__hanger_type__alambre
+msgid "Alambre"
+msgstr ""
+
+#. module: bisel_fields
+#: model:res.groups,name:bisel_fields.picking_approve_user_central
+msgid "Approves transfers Bodega Central"
+msgstr "Aprueba traslados Bodega Central"
+
+#. module: bisel_fields
+#: model:res.groups,name:bisel_fields.picking_approve_user_suc1
+msgid "Approves transfers in Americas"
+msgstr "Aprueba transferencias en América"
+
+#. module: bisel_fields
+#: model:res.groups,name:bisel_fields.picking_approve_user_suc3
+msgid "Approves transfers in Condado"
+msgstr "Aprueba transferencias en Condado"
+
+#. module: bisel_fields
+#: model:res.groups,name:bisel_fields.picking_approve_user_suc2
+msgid "Approves transfers in Peri Roosevelt"
+msgstr "Aprueba transferencias en Peri Roosevelt"
+
+#. module: bisel_fields
+#: model:res.groups,name:bisel_fields.picking_approve_user_suc4
+msgid "Approves transfers in Varieta"
+msgstr "Aprueba transferencias en Varieta"
+
+#. module: bisel_fields
+#: model:res.groups,name:bisel_fields.picking_approve_user_suc5
+msgid "Aprueba Transferencias in Vistares"
+msgstr "Aprueba Transferencias en Vistares"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__hanger_type__armella
+msgid "Armellas"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__author
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__author
+msgid "Author"
+msgstr "Autor"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__chrome_type__autoadhesivo
+msgid "Autoadhesivo"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__chrome_type__back_light
+msgid "Back Light"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__size__grande
+msgid "Big"
+msgstr "Grande"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__letragrande
+msgid "Big Print"
+msgstr "Letra Grande"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__bilingue
+msgid "Bilingual"
+msgstr "Bilingüe"
+
+#. module: bisel_fields
+#: model_terms:ir.ui.view,arch_db:bisel_fields.product_template_bisel_only_form_view
+msgid "Bisel"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__cover_type__carton
+msgid "Carton"
+msgstr "Cartón"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__chrome_type__cartulina
+msgid "Cartulina"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.actions.act_window,name:bisel_fields.action_category_principal
+#: model:ir.ui.menu,name:bisel_fields.menu_category_principal
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_category_principal_form
+msgid "Category Principal"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__religion__catolico
+msgid "Catholic"
+msgstr "Católico"
+
+#. module: bisel_fields
+#: model:ir.actions.act_window,name:bisel_fields.action_celebration_day
+#: model:ir.ui.menu,name:bisel_fields.menu_celebration_day
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_celebration_day_form
+msgid "Celebration Day"
+msgstr "Ocasión"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_celebration_day__name
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__celebration_day_id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__celebration_day_id
+msgid "Celebration day"
+msgstr "Ocasión"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_animal_character__name
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__animal_id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__animal_id
+msgid "Character or animal"
+msgstr "Animal o Personaje"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__chrome_type
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__chrome_type
+msgid "Chrome Type"
+msgstr "Tipo de Cromo"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__clasification
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__clasification
+msgid "Clasificatión"
+msgstr "Clasificación"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__clasp_type
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__clasp_type
+msgid "Clasp Type"
+msgstr "Tipo de Cierre"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasp_type__broche
+msgid "Clip"
+msgstr "Broche"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal__code
+msgid "Code"
+msgstr "Código"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__placement__colgar
+msgid "Colgar"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_colors__name
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__color_ids
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__color_ids
+msgid "Color"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__concordance
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__concordance
+msgid "Concordance"
+msgstr "Tiene concordancia"
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__cover_type
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__cover_type
+msgid "Cover type"
+msgstr "Tipo de Pasta"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_animal_character__create_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal__create_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_celebration_day__create_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_extra_decoration__create_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_forged_steel__create_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_item_type__create_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_product_colors__create_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_product_materials__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_animal_character__create_date
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal__create_date
+#: model:ir.model.fields,field_description:bisel_fields.field_celebration_day__create_date
+#: model:ir.model.fields,field_description:bisel_fields.field_extra_decoration__create_date
+#: model:ir.model.fields,field_description:bisel_fields.field_forged_steel__create_date
+#: model:ir.model.fields,field_description:bisel_fields.field_item_type__create_date
+#: model:ir.model.fields,field_description:bisel_fields.field_product_colors__create_date
+#: model:ir.model.fields,field_description:bisel_fields.field_product_materials__create_date
+msgid "Created on"
+msgstr "Creado en"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__moulding__cuadrado
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__style__cuadrado
+msgid "Cuadrado"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_extra_decoration__name
+msgid "Decoracion Extra"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__religion
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__religion
+msgid "Denomination"
+msgstr "Denominación"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__devocional
+msgid "Devotional"
+msgstr "Devocional"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__state__discontinued
+msgid "Discontinued"
+msgstr "Descontinuado"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_animal_character__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_celebration_day__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_extra_decoration__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_forged_steel__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_item_type__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_product_colors__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_product_materials__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__display_name
+#: model:ir.model.fields,field_description:bisel_fields.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__religion__evangelico
+msgid "Evangelical"
+msgstr "Evangélica"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__evangelismo
+msgid "Evangelism"
+msgstr "Evangelismo"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__extra_decoration_id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__extra_decoration_id
+msgid "Extra decoration"
+msgstr "Decoración Extra"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__font_size
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__font_size
+msgid "Font Size"
+msgstr "Tamaño de Letra"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__forged_steel_id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__forged_steel_id
+msgid "Forged Steel"
+msgstr "Forja"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_forged_steel__name
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__hanger_type__forja
+msgid "Forja"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__bible_gender
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__bible_gender
+msgid "Gender"
+msgstr "Género"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__bible_gender__caballero
+msgid "Gentleman"
+msgstr "Caballero"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__size__gigante
+msgid "Giant"
+msgstr "Gigante"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__letragigante
+msgid "Giant Print"
+msgstr "Letra Gigante"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__hanger_type
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__hanger_type
+msgid "Hanger Type"
+msgstr "Tipo de colgador"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__cover_type__pasta_dura
+msgid "Hard Cover"
+msgstr "Tapa dura"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_animal_character__id
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal__id
+#: model:ir.model.fields,field_description:bisel_fields.field_celebration_day__id
+#: model:ir.model.fields,field_description:bisel_fields.field_extra_decoration__id
+#: model:ir.model.fields,field_description:bisel_fields.field_forged_steel__id
+#: model:ir.model.fields,field_description:bisel_fields.field_item_type__id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_colors__id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_materials__id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__id
+#: model:ir.model.fields,field_description:bisel_fields.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__isbn
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__isbn
+msgid "ISBN"
+msgstr "ISBN 13"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__ilustrar
+msgid "Ilustrar"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__cover_type__imitacion_piel
+msgid "Imitation Leather"
+msgstr "Imitación Cuero"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__index
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__index
+msgid "Index"
+msgstr "Tiene Índice"
+
+#. module: bisel_fields
+#: model:ir.actions.act_window,name:bisel_fields.action_item_type
+#: model:ir.ui.menu,name:bisel_fields.menu_item_type
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_item_type_form
+msgid "Item Type"
+msgstr "Tipo de artículo"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_item_type__name
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__principal_item_id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__principal_item_id
+msgid "Item type"
+msgstr "Tipo de artículo"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__bible_gender__ninos
+msgid "Kids"
+msgstr "Niños"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__bible_gender__dama
+msgid "Lady"
+msgstr "Dama"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_animal_character____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_celebration_day____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_extra_decoration____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_forged_steel____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_item_type____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_product_colors____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_product_materials____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template____last_update
+#: model:ir.model.fields,field_description:bisel_fields.field_res_partner____last_update
+msgid "Last Modified on"
+msgstr "Última modificación el"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_animal_character__write_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal__write_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_celebration_day__write_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_extra_decoration__write_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_forged_steel__write_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_item_type__write_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_product_colors__write_uid
+#: model:ir.model.fields,field_description:bisel_fields.field_product_materials__write_uid
+msgid "Last Updated by"
+msgstr "Actualizado por"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_animal_character__write_date
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal__write_date
+#: model:ir.model.fields,field_description:bisel_fields.field_celebration_day__write_date
+#: model:ir.model.fields,field_description:bisel_fields.field_extra_decoration__write_date
+#: model:ir.model.fields,field_description:bisel_fields.field_forged_steel__write_date
+#: model:ir.model.fields,field_description:bisel_fields.field_item_type__write_date
+#: model:ir.model.fields,field_description:bisel_fields.field_product_colors__write_date
+#: model:ir.model.fields,field_description:bisel_fields.field_product_materials__write_date
+msgid "Last Updated on"
+msgstr "Actualizado el"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__cover_type__piel
+msgid "Leather"
+msgstr "Cuero"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__hanger_type__liston
+msgid "Liston"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__material
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__material
+msgid "Materiales"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__materials_ids
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__materials_ids
+msgid "Materials"
+msgstr "Materiales"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__size__mediana
+msgid "Medium"
+msgstr "Medio"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__moulding
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__moulding
+msgid "Moulding"
+msgstr "Moldura"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__state__normal
+msgid "Normal"
+msgstr "Normal"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__apuntes
+msgid "Notes"
+msgstr "Notas (de apuntes)"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__style__ovalado
+msgid "Ovalado"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__number_pages
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__number_pages
+msgid "Page Number"
+msgstr "Numero de Páginas"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__chrome_type__papel
+msgid "Papel"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__paralela
+msgid "Paralell"
+msgstr "Paralela"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__moulding__pecho_paloma
+msgid "Pecho de paloma"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.module.category,name:bisel_fields.stock_picking_aprovve_manager
+msgid "Picking Approve"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__placement
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__placement
+msgid "Placement"
+msgstr "Colocar en"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_category_principal__name
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__principal_category_id
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__principal_category_id
+msgid "Principal Category"
+msgstr "Categoria Principal"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_materials__name
+msgid "Product Material Name"
+msgstr "Nombre de material"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__state
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__state
+msgid "Product State"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_product_template
+msgid "Product Template"
+msgstr "Plantilla de producto"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__pulpito
+msgid "Púlpit"
+msgstr "Púlpito"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__style__rectangular
+msgid "Rectangular"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__moulding__redondo
+msgid "Redondo"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__referencia
+msgid "Reference"
+msgstr "Referencia"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__state__renovation
+msgid "Renovation"
+msgstr "Renovación"
+
+#. module: bisel_fields
+#: model:ir.model.fields,help:bisel_fields.field_product_product__celebration_day_id
+#: model:ir.model.fields,help:bisel_fields.field_product_template__celebration_day_id
+msgid "Select Celebration day"
+msgstr "Seleccionar ocasión"
+
+#. module: bisel_fields
+#: model:ir.model.fields,help:bisel_fields.field_product_product__principal_item_id
+#: model:ir.model.fields,help:bisel_fields.field_product_template__principal_item_id
+msgid "Select Item type"
+msgstr "Seleccionar tipo de producto"
+
+#. module: bisel_fields
+#: model:ir.model.fields,help:bisel_fields.field_product_product__principal_category_id
+#: model:ir.model.fields,help:bisel_fields.field_product_template__principal_category_id
+msgid "Select Principal Category"
+msgstr "Seleccionar categoría principal"
+
+#. module: bisel_fields
+#: model:ir.model.fields,help:bisel_fields.field_product_product__animal_id
+#: model:ir.model.fields,help:bisel_fields.field_product_template__animal_id
+msgid "Select character or animal"
+msgstr "Seleccionar animal o personaje"
+
+#. module: bisel_fields
+#: model:ir.model.fields,help:bisel_fields.field_product_product__extra_decoration_id
+#: model:ir.model.fields,help:bisel_fields.field_product_template__extra_decoration_id
+msgid "Select extra decoration"
+msgstr "Seleccionar decoración extra"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__size
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__size
+msgid "Size"
+msgstr "Tamaño"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__size__pequena
+msgid "Small"
+msgstr "Pequeño"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__size__mini_bolsillo
+msgid "Small Pocket"
+msgstr "De Bolsillo (Pequeña)"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__placement__sobreponer
+msgid "Sobreponer"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__cover_type__pasta_suave
+msgid "Soft Cover"
+msgstr "Tapa blanda"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__estudio
+msgid "Study"
+msgstr "Estudio"
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__style
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__style
+msgid "Style"
+msgstr "Estilo"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasification__letrasuper
+msgid "Super Giant Print"
+msgstr "Super Letra Gigante"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__chrome_type__tela_plazo
+msgid "Tela Plazo"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__chrome_type__texcote
+msgid "Texcoté"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__style__trapezoidal
+msgid "Trapezoidal"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__style__triangular
+msgid "Triangular"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__hanger_type__triangulo
+msgid "Triangulo"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasp_type__velcro
+msgid "Velcro"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model.fields,field_description:bisel_fields.field_product_product__verse
+#: model:ir.model.fields,field_description:bisel_fields.field_product_template__verse
+msgid "Verse"
+msgstr "Versículo"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__bible_gender__joven
+msgid "Young"
+msgstr "Joven"
+
+#. module: bisel_fields
+#: model:ir.model.fields.selection,name:bisel_fields.selection__product_template__clasp_type__ziper
+msgid "Ziper"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.actions.act_window,name:bisel_fields.action_animal_character
+#: model:ir.ui.menu,name:bisel_fields.menu_animal_character
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_animal_character_form
+msgid "animal character"
+msgstr "Animal o Personaje"
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_animal_character
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_animal_character_tree
+msgid "animal.character"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_category_principal
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_category_principal_tree
+msgid "category.principal"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_celebration_day
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_celebration_day_tree
+msgid "celebration.day"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.actions.act_window,name:bisel_fields.action_extra_decoration
+#: model:ir.ui.menu,name:bisel_fields.menu_extra_decoration
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_extra_decoration_form
+msgid "extra decoration"
+msgstr "decoración extra"
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_extra_decoration
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_extra_decoration_tree
+msgid "extra.decoration"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.actions.act_window,name:bisel_fields.action_forged_steel
+#: model:ir.ui.menu,name:bisel_fields.menu_forged_steel
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_forged_steel_form
+msgid "forged steel"
+msgstr "Forja"
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_forged_steel
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_forged_steel_tree
+msgid "forged.steel"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_item_type
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_item_type_tree
+msgid "item.type"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.actions.act_window,name:bisel_fields.action_product_colors
+#: model:ir.ui.menu,name:bisel_fields.menu_product_colors
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_product_colors_form
+msgid "product colors"
+msgstr "Color"
+
+#. module: bisel_fields
+#: model:ir.actions.act_window,name:bisel_fields.action_product_materials
+#: model:ir.ui.menu,name:bisel_fields.menu_product_materials
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_product_materials_form
+msgid "product materials"
+msgstr "Materiales"
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_product_colors
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_product_colors_tree
+msgid "product.colors"
+msgstr ""
+
+#. module: bisel_fields
+#: model:ir.model,name:bisel_fields.model_product_materials
+#: model_terms:ir.ui.view,arch_db:bisel_fields.view_product_materials_tree
+msgid "product.materials"
+msgstr ""

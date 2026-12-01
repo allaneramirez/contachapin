@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="payment_acquirer_qpay" model="payment.acquirer">
+            <field name="name">qpay</field>
+            <field name="provider">qpay</field>
+            <field name="company_id" ref="base.main_company"/>
+            <field name="state">test</field>
+            <field name="qpay_key_id">123</field>
+            <field name="view_template_id" ref="qpay_form"/>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,116 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sh_landed_cost_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 15.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-05-23 06:42+0000\n"
+"PO-Revision-Date: 2022-05-23 06:42+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sh_landed_cost_report
+#: model:ir.actions.report,print_report_name:sh_landed_cost_report.sh_landed_cost_report_templates
+msgid "'Landed Costs - %s' % (object.name)"
+msgstr "'Costos de aterrizaje - %s' % (object.name)"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "<b>Date</b>"
+msgstr "<b> fecha </b>"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "<b>Journal</b>"
+msgstr "<b> Journal </b>"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "<b>Transfers</b>"
+msgstr "<b> Transferencias </b>"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Account"
+msgstr "Cuenta"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Additional Costs"
+msgstr "Costes adicionales"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Additional Landed Cost"
+msgstr "Costo adicional de aterrizaje"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Cost"
+msgstr "Costo"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Cost Line"
+msgstr "Línea de costo"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Description"
+msgstr "Descripción"
+
+#. module: sh_landed_cost_report
+#: model:ir.actions.report,name:sh_landed_cost_report.sh_landed_cost_report_templates
+msgid "Landed Cost"
+msgstr "Coste de aterrizaje"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Landed Cost -"
+msgstr "Coste de aterrizaje -"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "New Value"
+msgstr "Nuevo valor"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Original Value"
+msgstr "Valor original"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Product"
+msgstr "Producto"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Quantity"
+msgstr "Cantidad"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Split Method"
+msgstr "Método dividido"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Valuation Adjustments"
+msgstr "Ajustes de valoración"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Volume"
+msgstr "Volumen"
+
+#. module: sh_landed_cost_report
+#: model_terms:ir.ui.view,arch_db:sh_landed_cost_report.sh_landed_cost_report_temp
+msgid "Weight"
+msgstr "Peso"

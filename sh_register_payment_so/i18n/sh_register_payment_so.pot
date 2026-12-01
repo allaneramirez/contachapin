@@ -1,0 +1,175 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sh_register_payment_so
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.1alpha1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-10-23 11:48+0000\n"
+"PO-Revision-Date: 2020-10-23 11:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__sh_payment_amount
+msgid "Advance Pay Amount"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:res.groups,name:sh_register_payment_so.group_advance_payment
+msgid "Advance Payment (Sale)"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.actions.act_window,name:sh_register_payment_so.action_view_sale_payment_wizard_view
+msgid "Advance Sale Payment"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: code:addons/sh_register_payment_so/wizard/payment_wizard.py:0
+#, python-format
+msgid "Amount of advance is greater than residual amount on sale"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: code:addons/sh_register_payment_so/wizard/payment_wizard.py:0
+#, python-format
+msgid "Amount of advance must be positive."
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model_terms:ir.ui.view,arch_db:sh_register_payment_so.view_sale_payment_wizard_view
+msgid "Cancel"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model_terms:ir.ui.view,arch_db:sh_register_payment_so.view_sale_payment_wizard_view
+msgid "Currency"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__sh_currency_rate
+msgid "Currency Rate"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment__display_name
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__display_name
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_sale_order__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment__id
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__id
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_sale_order__id
+msgid "ID"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment____last_update
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard____last_update
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_sale_order____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__sh_origin
+msgid "Origin"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__sh_journal_id
+msgid "Payment (Journal)"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__sh_currency_id
+msgid "Payment Currency"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__sh_date
+msgid "Payment Date"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model_terms:ir.ui.view,arch_db:sh_register_payment_so.view_sale_payment_wizard_view
+msgid "Payment Details"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__sh_payment_method_id
+msgid "Payment Method"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model,name:sh_register_payment_so.model_account_payment_wizard
+msgid "Payment Wizard"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model,name:sh_register_payment_so.model_account_payment
+msgid "Payments"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model_terms:ir.ui.view,arch_db:sh_register_payment_so.view_order_form_inherited_payment_advance
+#: model_terms:ir.ui.view,arch_db:sh_register_payment_so.view_sale_payment_wizard_view
+msgid "Register Payment"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model_terms:ir.ui.view,arch_db:sh_register_payment_so.view_order_form_inherited_payment_advance
+msgid "Register Payment Information"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_sale_order__sh_amount_resisual
+msgid "Residual amount"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment__sale_id
+msgid "Sale"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model,name:sh_register_payment_so.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_sale_order__sh_account_payment_ids
+msgid "Sh Account Payment"
+msgstr ""
+
+#. module: sh_register_payment_so
+#: model:ir.model.fields,field_description:sh_register_payment_so.field_account_payment_wizard__sh_total_amount
+msgid "Total Amount"
+msgstr ""

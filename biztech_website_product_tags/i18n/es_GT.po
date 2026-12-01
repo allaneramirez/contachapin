@@ -1,0 +1,141 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* biztech_website_product_tags
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-04-15 03:10+0000\n"
+"PO-Revision-Date: 2022-04-14 21:11-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_GT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.0.1\n"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__display_name
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_product_template__display_name
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_website__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,help:biztech_website_product_tags.field_biztech_product_tags__active
+msgid "Enable or Disable tag from website"
+msgstr "Habilitar o deshabilitar la etiqueta del sitio web"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__id
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_product_template__id
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_website__id
+msgid "ID"
+msgstr ""
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags____last_update
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_product_template____last_update
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_website____last_update
+msgid "Last Modified on"
+msgstr "Última modificación el"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: biztech_website_product_tags
+#: model_terms:ir.ui.view,arch_db:biztech_website_product_tags.kingfisher_pro_product_tag
+msgid "Popular Tags"
+msgstr "Etiquetas populares"
+
+#. module: biztech_website_product_tags
+#: model:ir.actions.act_window,name:biztech_website_product_tags.action_for_biztech_product_tags
+#: model:ir.ui.menu,name:biztech_website_product_tags.biztech_product_tags
+#: model_terms:ir.ui.view,arch_db:biztech_website_product_tags.biztech_tags_product_template_form_view
+msgid "Product Tags"
+msgstr "Etiquetas de producto"
+
+#. module: biztech_website_product_tags
+#: model:ir.model,name:biztech_website_product_tags.model_product_template
+msgid "Product Template"
+msgstr "Plantilla de producto"
+
+#. module: biztech_website_product_tags
+#: model_terms:ir.ui.view,arch_db:biztech_website_product_tags.kingfisher_pro_product_tag
+msgid "Product tags are not defined."
+msgstr "No se han definido etiquetas de productos"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__product_ids
+#: model_terms:ir.ui.view,arch_db:biztech_website_product_tags.form_view_for_biztech_product_tags
+msgid "Products"
+msgstr "Productos"
+
+#. module: biztech_website_product_tags
+#: model:ir.model,name:biztech_website_product_tags.model_biztech_product_tags
+msgid "Products Tags"
+msgstr "Etiqueta de productos"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__sequence
+#: model_terms:ir.ui.view,arch_db:biztech_website_product_tags.form_view_for_biztech_product_tags
+#: model_terms:ir.ui.view,arch_db:biztech_website_product_tags.list_view_for_biztech_product_tags
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_biztech_product_tags__name
+#: model:ir.model.fields,help:biztech_website_product_tags.field_biztech_product_tags__name
+msgid "Tag Name"
+msgstr "Nombre de la etiqueta"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.constraint,message:biztech_website_product_tags.constraint_biztech_product_tags_unique_tag_name
+msgid "Tag name should be unique..!"
+msgstr "El nombre de la etiqueta debe ser único..!"
+
+#. module: biztech_website_product_tags
+#: model_terms:ir.ui.view,arch_db:biztech_website_product_tags.kingfisher_pro_product_tag
+msgid "Tag:"
+msgstr "Etiqueta:"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_product_product__tag_ids
+#: model:ir.model.fields,field_description:biztech_website_product_tags.field_product_template__tag_ids
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. module: biztech_website_product_tags
+#: model:ir.model,name:biztech_website_product_tags.model_website
+msgid "Website"
+msgstr "Sitio web"
+
+#. module: biztech_website_product_tags
+#: model:ir.model.fields,help:biztech_website_product_tags.field_biztech_product_tags__sequence
+msgid "You can define sequence of tags you want to show tags"
+msgstr "Puede definir la secuencia de etiquetas que desea mostrar"

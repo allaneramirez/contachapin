@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="action_stock_move_location" model="ir.actions.report">
+        <field name="name">Stock Move Location Report</field>
+        <field name="model">stock.move</field>
+        <field name="report_type">xlsx</field>
+        <field name="report_name">summary_stock_move_location_report.ssml_report_xls</field>
+        <field name="report_file">summary_stock_move_location_report.ssml_report_xls</field>
+        <field name="attachment_use">False</field>
+    </record>
+</odoo>

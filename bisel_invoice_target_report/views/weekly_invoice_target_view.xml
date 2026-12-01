@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="view_weekly_invoice_target_form" model="ir.ui.view">
+            <field name="name">weekly.invoice.target.form</field>
+            <field name="model">weekly.invoice.target</field>
+            <field name="arch" type="xml">
+                <form string="Weekly Invoice Target">
+                    <sheet>
+                        <group style="width:50%;">
+                            <field name="name"/>
+
+                            <field name="start_date" required="1"/>
+                            <field name="end_date" required="1"/>
+                            <field name="journal_id" widget="many2many_tags"
+                                   options="{'no_create': True, 'no_create_edit':True}"
+                                   domain="[('type','in',['sale',])]"/>
+                            <field name="invoice_target_amount"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_weekly_invoice_target_tree" model="ir.ui.view">
+            <field name="name">weekly.invoice.target.tree</field>
+            <field name="model">weekly.invoice.target</field>
+            <field name="arch" type="xml">
+                <tree string="Weekly Invoice Target">
+                    <field name="name"/>
+                    <field name="start_date"/>
+                    <field name="end_date"/>
+                    <field name="journal_id"/>
+                    <field name="invoice_target_amount"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="action_weekly_invoice_target" model="ir.actions.act_window">
+            <field name="name">Weekly Invoice Target</field>
+            <field name="res_model">weekly.invoice.target</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem
+                name="Weekly Invoice Target"
+                action="action_weekly_invoice_target"
+                id="menu_weekly_invoice_target"
+                parent="menu_child_target"
+                sequence="3"/>
+    </data>
+</odoo>

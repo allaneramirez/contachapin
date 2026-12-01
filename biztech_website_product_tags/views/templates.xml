@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="asset_frontend" inherit_id="website.assets_frontend" name="Product Tags Assets frontend">
+        <xpath expr="." position="inside">
+            <link href="/biztech_website_product_tags/static/src/scss/custom.scss" rel="stylesheet" type="text/scss" />
+            <script src="/biztech_website_product_tags/static/src/js/custom.js" type="text/javascript"/>
+        </xpath>
+    </template>
+
+    <!-- Product Tags -->
+    <template id="kingfisher_pro_product_tag" inherit_id="website_sale.products" active="False" customize_show="True" name="Product Tags">
+        <xpath expr="//div[@id='products_grid_before']" position="before">
+            <t t-set="enable_left_column" t-value="True"/>
+        </xpath>
+        <xpath expr="//div[@id='products_grid_before']" position="inside">
+            <t t-set="has_product_tags" t-value="website.get_product_tags()" />
+            <div class="popular-tags">
+                <div class="left-title mt16">
+                    <h3>Popular Tags</h3>
+                    <hr/>
+                    <div t-if="request.session.get('tag')" class="popular-tags">
+                        <ul id="selectedattr">
+                            <label id="tag" class="label label-info">
+                                <span>Tag: <t t-esc="request.session['tag'][1]"/></span>
+                                <a id="clear">X</a>
+                            </label>
+                        </ul>
+                        <hr/>
+                    </div>
+                </div>
+                <ul t-if="has_product_tags" class="tags">
+                    <t t-foreach="has_product_tags" t-as="c">
+                        <li>
+                            <a t-att-href="'%s'%c[1]" t-field="c[0].name"></a>
+                        </li>
+                    </t>
+                </ul>
+                <ul t-if="not has_product_tags">
+                    Product tags are not defined.
+                </ul>
+            </div>
+        </xpath>
+        <xpath expr="//div[@id='products_grid_before']" position="attributes">
+            <attribute name="class">col-lg-3 col-md-4 col-12</attribute>
+        </xpath>
+        <xpath expr="//div[@id='products_grid']" position="attributes">
+            <attribute name="class">col-lg-9 col-md-8</attribute>
+        </xpath>
+    </template>
+</odoo>

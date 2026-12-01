@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_yearly_invoice_target_user,yearly_invoice_target_user,model_yearly_invoice_target,base.group_user,1,1,1,1
+access_monthly_invoice_target_user,monthly_invoice_target_user,model_monthly_invoice_target,base.group_user,1,1,1,1
+access_weekly_invoice_target_user,weekly_invoice_target_user,model_weekly_invoice_target,base.group_user,1,1,1,1
+access_daily_invoice_target_user,daily_invoice_target_user,model_daily_invoice_target,base.group_user,1,1,1,1
+access_wizard_stock_history_user,wizard_stock_history_user,model_wizard_stock_history,base.group_user,1,1,1,1

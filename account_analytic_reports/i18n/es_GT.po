@@ -1,0 +1,68 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_analytic_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-09-13 05:03+0000\n"
+"PO-Revision-Date: 2023-09-12 23:04-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_GT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.3.2\n"
+
+#. module: account_analytic_reports
+#: model_terms:ir.ui.view,arch_db:account_analytic_reports.inherit_report_financial
+msgid "<strong>Analytic Accounts :</strong>"
+msgstr "<strong>Cuentas analíticas :</strong>"
+
+#. module: account_analytic_reports
+#: model:ir.model,name:account_analytic_reports.model_accounting_report
+msgid "Accounting Report"
+msgstr "Reporte de Contabilidad"
+
+#. module: account_analytic_reports
+#: model:ir.model.fields,field_description:account_analytic_reports.field_accounting_report__analytic_account_ids
+msgid "Analytic Accounts"
+msgstr "Cuentas analíticas"
+
+#. module: account_analytic_reports
+#: model:ir.model.fields,field_description:account_analytic_reports.field_accounting_report__display_name
+#: model:ir.model.fields,field_description:account_analytic_reports.field_report_accounting_pdf_reports_report_financial__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: account_analytic_reports
+#: model:ir.ui.menu,name:account_analytic_reports.menu_financial_account_report
+msgid "Financial Report"
+msgstr "Informe financiero"
+
+#. module: account_analytic_reports
+#: model:ir.actions.act_window,name:account_analytic_reports.action_account_report
+#: model:ir.model,name:account_analytic_reports.model_report_accounting_pdf_reports_report_financial
+msgid "Financial Reports"
+msgstr "Informes financieros"
+
+#. module: account_analytic_reports
+#: code:addons/account_analytic_reports/models/account_financial_report.py:0
+#, python-format
+msgid "Form content is missing, this report cannot be printed."
+msgstr "Falta el contenido del formulario, este informe no se puede imprimir."
+
+#. module: account_analytic_reports
+#: model:ir.model.fields,field_description:account_analytic_reports.field_accounting_report__id
+#: model:ir.model.fields,field_description:account_analytic_reports.field_report_accounting_pdf_reports_report_financial__id
+msgid "ID"
+msgstr "ID (identificación)"
+
+#. module: account_analytic_reports
+#: model:ir.model.fields,field_description:account_analytic_reports.field_accounting_report____last_update
+#: model:ir.model.fields,field_description:account_analytic_reports.field_report_accounting_pdf_reports_report_financial____last_update
+msgid "Last Modified on"
+msgstr "Última modificación en"

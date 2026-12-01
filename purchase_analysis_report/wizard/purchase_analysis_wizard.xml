@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="purchase_analysis_form_wizard" model="ir.ui.view">
+        <field name="name">Purchase Analysis Form Wizard</field>
+        <field name="model">purchase.analysis.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Purchase Analysis Wizard">
+                <group col="4" string="Date Range for Data Analysis">
+                    <field name="from_date" required="1"/>
+                    <field name="to_date" required="1" readonly="1"/>
+                </group>
+                <hr/>
+                <group string="Días a Abastecer">
+                    <group>
+                        <field name="dias_abastecer"/>
+                    </group>
+                </group>
+                <group string="Product Filters">
+                    <group>
+                        <field name="product_id"/>
+                        <field name="product_categ_id"/>
+                        <field name="default_code"/>
+                        <field name="supplier_name"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_print_excel" string="Print Excel" type="object"
+                            class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_purchase_analysis_wizard" model="ir.actions.act_window">
+        <field name="name">Purchase Analysis Wizard</field>
+        <field name="res_model">purchase.analysis.wizard</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="purchase_analysis_form_wizard"/>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem name="Purchase Analysis Report" parent="purchase.menu_purchase_products"
+              id="menu_purchase_analysis_wizard"
+              action="action_purchase_analysis_wizard"
+              sequence="1"/>
+</odoo>

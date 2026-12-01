@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="conciliacion_bancaria_view_account_journal_form" model="ir.ui.view">
+            <field name="name">conciliacion_bancaria.account.journal.form</field>
+            <field name="model">account.journal</field>
+            <field name="inherit_id" ref="account.view_account_journal_form" />
+            <field name="arch" type="xml">
+                <field name="bank_id" position="after">
+                    <field name="tipo_movimiento"/>
+                </field>
+            </field>
+        </record>
+
+       <!-- <record id="kanban_account_journal_dashbord_01" model="ir.ui.view">
+            <field name="name">conciliacion_bancaria.dashboard.kanban</field>
+            <field name="model">account.journal</field>
+            <field name="inherit_id" ref="account.account_journal_dashboard_kanban_view" />
+            <field name="arch" type="xml">
+	            <data>
+					<xpath expr="//div[@name=&quot;bank_cash_commands&quot;]" position="replace">
+		                <div t-if="journal_type == 'bank'">
+		                </div>
+		            </xpath>
+		            <xpath expr="//div[@name=&quot;bank_journal_cta&quot;]" position="replace">
+		                <div name="bank_statement_create_button" t-if="dashboard.bank_statements_source != 'online_sync'"></div>
+		            </xpath>
+		            <xpath expr="//div[@name=&quot;latest_statement&quot;]" position="replace">
+		                <div></div>
+		            </xpath>
+	            </data>
+            </field>
+        </record> -->
+
+
+
+
+
+    </data>
+</odoo>

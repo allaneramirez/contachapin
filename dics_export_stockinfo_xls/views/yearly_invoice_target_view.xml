@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="view_yearly_invoice_target_form" model="ir.ui.view">
+            <field name="name">yearly.invoice.target.form</field>
+            <field name="model">yearly.invoice.target</field>
+            <field name="arch" type="xml">
+                <form string="Yearly Invoice Target">
+                    <sheet>
+                        <group style="width:50%;">
+                            <field name="name"/>
+                            <field name="fiscal_year_id" options="{'no_create': True, 'no_create_edit':True}"/>
+                            <field name="journal_id" widget="many2many_tags"
+                                   options="{'no_create': True, 'no_create_edit':True}"
+                                   domain="[('type','in',['sale'])]"/>
+                            <field name="invoice_target_amount"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_yearly_invoice_target_tree" model="ir.ui.view">
+            <field name="name">yearly.invoice.target.tree</field>
+            <field name="model">yearly.invoice.target</field>
+            <field name="arch" type="xml">
+                <tree string=" Yearly Invoice Target">
+                    <field name="name"/>
+                    <field name="fiscal_year_id"/>
+                    <field name="journal_id"/>
+                    <field name="invoice_target_amount"/>
+                </tree>
+            </field>
+        </record>
+
+
+        <record id="action_yearly_invoice_target" model="ir.actions.act_window">
+            <field name="name">Yearly Invoice Target</field>
+            <field name="res_model">yearly.invoice.target</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+
+        <!--        <menuitem name="Target" id="menu_target" />-->
+
+        <menuitem
+                name="Yearly Invoice Target"
+                action="action_yearly_invoice_target"
+                id="menu_yearly_invoice_target"
+                parent="dics_export_stockinfo_xls.menu_child_target"
+                sequence="1"/>
+    </data>
+</odoo>

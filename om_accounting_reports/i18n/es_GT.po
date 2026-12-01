@@ -1,0 +1,164 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* om_accounting_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-12-06 18:39+0000\n"
+"PO-Revision-Date: 2022-12-06 12:47-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_GT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"X-Generator: Poedit 3.2.2\n"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_aged_trial_balance
+msgid "Account Aged Trial balance Report"
+msgstr "Informe de comprobación de saldos vencidos de la cuenta"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_common_report
+msgid "Account Common Report"
+msgstr "Informe de cuenta corriente"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_report_partner_ledger
+msgid "Account Partner Ledger"
+msgstr "Libro mayor de empresas"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_print_journal
+msgid "Account Print Journal"
+msgstr "Imprimir diario contable"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_accounting_report
+msgid "Accounting Report"
+msgstr "Informe de contabilidad"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_bankbook_report
+msgid "Bank Book Report"
+msgstr "Informe de libro de bancos"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_cashbook_report
+msgid "Cash Book Report"
+msgstr "Informe de Libro de Caja"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_daybook_report
+msgid "Day Book Report"
+msgstr "Reporte Diario"
+
+#. module: om_accounting_reports
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_aged_trial_balance__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_balance_report__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_bankbook_report__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_cashbook_report__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_common_account_report__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_common_journal_report__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_common_partner_report__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_common_report__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_daybook_report__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_print_journal__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_report_general_ledger__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_report_partner_ledger__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_tax_report_wizard__report_details
+#: model:ir.model.fields,field_description:om_accounting_reports.field_accounting_report__report_details
+msgid "Details"
+msgstr "Detalles"
+
+#. module: om_accounting_reports
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_aged_trial_balance__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_balance_report__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_bankbook_report__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_cashbook_report__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_common_report__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_daybook_report__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_print_journal__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_report_general_ledger__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_report_partner_ledger__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_tax_report_wizard__display_name
+#: model:ir.model.fields,field_description:om_accounting_reports.field_accounting_report__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_report_general_ledger
+msgid "General Ledger Report"
+msgstr "Reporte de Libro Mayor"
+
+#. module: om_accounting_reports
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_aged_trial_balance__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_balance_report__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_bankbook_report__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_cashbook_report__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_common_report__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_daybook_report__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_print_journal__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_report_general_ledger__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_report_partner_ledger__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_tax_report_wizard__id
+#: model:ir.model.fields,field_description:om_accounting_reports.field_accounting_report__id
+msgid "ID"
+msgstr "ID"
+
+#. module: om_accounting_reports
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_aged_trial_balance____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_balance_report____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_bankbook_report____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_cashbook_report____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_common_report____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_daybook_report____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_print_journal____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_report_general_ledger____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_report_partner_ledger____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_account_tax_report_wizard____last_update
+#: model:ir.model.fields,field_description:om_accounting_reports.field_accounting_report____last_update
+msgid "Last Modified on"
+msgstr "Última modificación en"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_tax_report_wizard
+msgid "Tax Report"
+msgstr "Reporte Impuestos"
+
+#. module: om_accounting_reports
+#: model:ir.model,name:om_accounting_reports.model_account_balance_report
+msgid "Trial Balance Report"
+msgstr "Informe de Balance de Comprobación"
+
+#. module: om_accounting_reports
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_aged_balance_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_common_excel_report_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_balance_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_bankbook_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_cashbook_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_daybook_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_general_ledger_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_partner_ledger_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_print_journal_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.accounting_tax_report_excel_view
+msgid "View"
+msgstr "Ver"
+
+#. module: om_accounting_reports
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_aged_balance_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_common_excel_report_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_balance_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_bankbook_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_cashbook_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_daybook_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_general_ledger_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_partner_ledger_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.account_report_print_journal_excel_view
+#: model_terms:ir.ui.view,arch_db:om_accounting_reports.accounting_tax_report_excel_view
+msgid "or"
+msgstr "o"

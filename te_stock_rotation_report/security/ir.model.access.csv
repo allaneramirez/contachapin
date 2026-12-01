@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_te_stock_rotation_wizard,access_te_stock_rotation_wizard,model_te_stock_rotation_wizard,stock.group_stock_user,1,1,1,0
+access_stock_rotation_report_excel,access_stock_rotation_report_excel,model_stock_rotation_report_excel,stock.group_stock_user,1,1,1,0

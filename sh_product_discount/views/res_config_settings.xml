@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="sh_product_discount_res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">sh.product.discount.res.config.settings.view.form.inherit.sale</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="10"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//div[@id='pricing_setting_container']" position="after">
+            	<h2>Discount Warning</h2>
+                <div class="row mt16 o_settings_container" id="sh_price_discount_warning_message">
+                	<div class="col-12 col-lg-offset-8 col-lg-8 o_setting_box">
+                        <div class="o_setting_left_pane">
+                            <field name="is_enable_discount_war_msg" />
+                        </div>
+                        <div class="o_setting_right_pane">
+                            <label for="is_enable_discount_war_msg" />
+                            <p class='text-muted'>Show Discount Warning Message.</p>
+                            <label for="discount_war_msg" attrs="{'invisible':[('is_enable_discount_war_msg','=',False)]}" />
+                            <field name="discount_war_msg" attrs="{'invisible':[('is_enable_discount_war_msg','=',False)],'required': [('is_enable_discount_war_msg', '=', True)]}" style='width: 80%;'/>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+	</record>
+</odoo>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sh_sale_config_view" model="ir.ui.view">
+        <field name="name">sh.sale.config.view</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//div[@data-key='sale_management']" position="inside">
+                <div class="col-xs-12 col-md-12">
+                    <h2>Sale Accounting Details</h2>
+                    <group>
+                        <field name="sh_display_invoice_details" />
+                        <field name="sh_display_payment_details" />
+                    </group>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

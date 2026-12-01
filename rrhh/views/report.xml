@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <report
+            id="custom_payslip_report"
+            model="hr.payslip"
+            string="Recibo de Pago a Empleados"
+            report_type="qweb-pdf"
+            name="rrhh.report_custom_payslip_temp"
+            file="rrhh.report_custom_payslip_temp"
+            paperformat ="paperformat_payslip"
+        />
+
+        <!--HABILITAR PARA DISTINTOS FORMATOS POR EMPLEADO
+        <report
+            id="rrhh_recibo"
+            string="Recibo Especifico"
+            model="hr.payslip"
+            report_type="qweb-pdf"
+            file="rrhh.recibo"
+            name="rrhh.recibo"
+        />-->
+
+        <!--HABILITAR PARA LIBRO DE SALARIOS-->
+        <!--<report
+            id="action_libro_salarios"
+            string="Libro de salarios"
+            model="hr.employee"
+            report_type="qweb-pdf"
+            file="rrhh.libro_salarios"
+            name="rrhh.libro_salarios"
+            paperformat ="paperformat_libro_salarios"
+            menu="False"
+        />-->
+
+        <!--HABILITAR PARA INFORME DEL EMPLEADOR-->
+        <!--<report
+            id="action_informe_empleador"
+            string="Informe del empleador"
+            model="hr.employee"
+            report_type="qweb-pdf"
+            file="rrhh.informe_empleador"
+            name="rrhh.informe_empleador"
+            menu="False"
+        />-->
+
+
+        <!-- PRESTAMOS -->
+
+        <report 
+            id="loan_summary_report"
+            string="Loan Summary"
+            model="loan.application"
+            report_type="qweb-pdf"
+            file="rrhh.report_loan_summary"
+            name="rrhh.report_loan_summary"
+        />
+
+        <report 
+            id="loan_contract_report"
+            string="Contract"
+            model="loan.application"
+            report_type="qweb-pdf"
+            file="rrhh.report_loan_contract"
+            name="rrhh.report_loan_contract"
+        />
+
+        <record id="summery_paperformat_euro" model="report.paperformat">
+            <field name="name">Loan Letter</field>
+            <field name="default" eval="True" />
+            <field name="format">Letter</field>
+            <field name="page_height">0</field>
+            <field name="page_width">0</field>
+            <field name="orientation">Portrait</field>
+            <field name="margin_top">40</field>
+            <field name="margin_bottom">33</field>
+            <field name="margin_left">7</field>
+            <field name="margin_right">7</field>
+            <field name="header_line" eval="False" />
+            <field name="header_spacing">50</field>
+            <field name="dpi">90</field>
+            <field name="report_ids" eval="[(6,0,[
+                                ref('rrhh.loan_contract_report'),
+                                ref('rrhh.loan_summary_report')])]"/>
+        </record>
+
+    </data>
+</odoo>

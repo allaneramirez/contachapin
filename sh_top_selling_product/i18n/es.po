@@ -1,0 +1,304 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sh_top_selling_product
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.1alpha1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-09-30 05:30+0000\n"
+"PO-Revision-Date: 2020-09-30 05:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sh_top_selling_product
+#: model:ir.actions.report,print_report_name:sh_top_selling_product.sh_top_selling_product_report_action
+msgid "'Top Selling Products'"
+msgstr "'Los productos más vendidos'"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid ""
+"<br/>\n"
+"\t                        \t<strong>Compare To Date :</strong>"
+msgstr ""
+"<br/>\n"
+"\t                        \t<strong>Para comparar Fecha:</strong>"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid ""
+"<br/>\n"
+"                       \t\t\t<strong>To Date :</strong>"
+msgstr ""
+"<br/>\n"
+"                       \t\t\t<strong>Hasta la fecha :</strong>"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid ""
+"<br/>\n"
+"                       \t<strong>To Date :</strong>"
+msgstr ""
+"<br/>\n"
+"                       \t<strong>Hasta la fecha :</strong>"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid "<strong>Compare From Date :</strong>"
+msgstr "<strong>Comparación De la fecha:</strong>"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid "<strong>Compare Product</strong>"
+msgstr "<strong>Comparar Producto</strong>"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid "<strong>From Date :</strong>"
+msgstr "<strong>Partir de la fecha :</strong>"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid "<strong>Product</strong>"
+msgstr "<strong>Producto</strong>"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid "<strong>Qty Sold</strong>"
+msgstr "<strong>Cantidad Vendido</strong>"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields.selection,name:sh_top_selling_product.selection__sh_tsp_top_selling_product_wizard__type__basic
+msgid "Basic"
+msgstr "Básico"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_tsp_top_selling_product_wizard_form_view
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.xls_report_view
+msgid "Close"
+msgstr "Cerrar"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__company_ids
+msgid "Companies"
+msgstr "Compañías"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields.selection,name:sh_top_selling_product.selection__sh_tsp_top_selling_product_wizard__type__compare
+msgid "Compare"
+msgstr "Comparar"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__date_compare_from
+msgid "Compare From Date"
+msgstr "Comparación De la fecha"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__date_compare_to
+msgid "Compare To Date"
+msgstr "Para comparar Fecha"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended__create_uid
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product__create_uid
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended__create_date
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product__create_date
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__create_date
+msgid "Created on"
+msgstr "Creado en"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended__display_name
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_report_sh_top_selling_product_sh_top_selling_product_doc__display_name
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product__display_name
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended__excel_file
+msgid "Download report Excel"
+msgstr "Descargar informe de Excel"
+
+#. module: sh_top_selling_product
+#: model:ir.model,name:sh_top_selling_product.model_excel_extended
+msgid "Excel Extended"
+msgstr "Excel Extended"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended__file_name
+msgid "Excel File"
+msgstr "Archivo Excel"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_tsp_top_selling_product_wizard_form_view
+msgid "Filter"
+msgstr "Filtrar"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__date_from
+msgid "From Date"
+msgstr "Partir de la fecha"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended__id
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_report_sh_top_selling_product_sh_top_selling_product_doc__id
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product__id
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__id
+msgid "ID"
+msgstr "CARNÉ DE IDENTIDAD"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended____last_update
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_report_sh_top_selling_product_sh_top_selling_product_doc____last_update
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product____last_update
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard____last_update
+msgid "Last Modified on"
+msgstr "Modificada por última vez"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended__write_uid
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product__write_uid
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización realizada por"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_excel_extended__write_date
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product__write_date
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__write_date
+msgid "Last Updated on"
+msgstr "Ultima actualización en"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid "Lost Products"
+msgstr "Productos perdidos"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+msgid "New Products"
+msgstr "nuevos productos"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__no_of_top_item
+msgid "No of Items"
+msgstr "No de artículos"
+
+#. module: sh_top_selling_product
+#: code:addons/sh_top_selling_product/wizard/top_selling_wizard.py:0
+#, python-format
+msgid "No of items must be positive. or not zero"
+msgstr "No de artículos debe ser positivo. o no cero"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_tsp_top_selling_product_wizard_form_view
+msgid "Print Report"
+msgstr "Imprimir reporte"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_tsp_top_selling_product_wizard_form_view
+msgid "Print Xls"
+msgstr "Imprimir Xls"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product__product_id
+msgid "Product"
+msgstr "Producto"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product__qty
+msgid "Qty Sold"
+msgstr "Cantidad Vendido"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__type
+msgid "Report Type"
+msgstr "Tipo de informe"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__team_id
+msgid "Sales Channel"
+msgstr "Canal de ventas"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__date_to
+msgid "To Date"
+msgstr "Hasta la fecha"
+
+#. module: sh_top_selling_product
+#: model:ir.actions.act_window,name:sh_top_selling_product.sh_tsp_top_selling_product_model_tree_action
+#: model:ir.actions.act_window,name:sh_top_selling_product.sh_tsp_top_selling_product_wizard_action
+#: model:ir.actions.report,name:sh_top_selling_product.sh_top_selling_product_report_action
+#: model:ir.ui.menu,name:sh_top_selling_product.sh_tsp_top_selling_products_main
+#: model:ir.ui.menu,name:sh_top_selling_product.sh_tsp_view_top_selling_products
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_top_selling_product_doc
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.sh_tsp_top_selling_product_wizard_form_view
+msgid "Top Selling Products"
+msgstr "Los productos más vendidos"
+
+#. module: sh_top_selling_product
+#: model:ir.actions.act_window,name:sh_top_selling_product.action_excel_form
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.xls_report_view
+msgid "Top Selling Products Xlsx"
+msgstr "Los productos más vendidos Xlsx"
+
+#. module: sh_top_selling_product
+#: model:ir.model,name:sh_top_selling_product.model_sh_tsp_top_selling_product_wizard
+msgid "Top selling product Transient model to just filter products"
+msgstr "Top producto más vendido modelo transitorio a los productos filtro"
+
+#. module: sh_top_selling_product
+#: model:ir.model,name:sh_top_selling_product.model_sh_tsp_top_selling_product
+msgid ""
+"Top selling product persistence model to  used in snippet or any other "
+"places"
+msgstr ""
+"Top producto más vendido persistencia modelo a utilizar en fragmento o cualquier otro"
+"lugares"
+
+#. module: sh_top_selling_product
+#: model:ir.model.fields,field_description:sh_top_selling_product.field_sh_tsp_top_selling_product_wizard__product_uom_qty
+msgid "Total Qty. Sold"
+msgstr "Calidad Total. Vendido"
+
+#. module: sh_top_selling_product
+#: model:ir.ui.menu,name:sh_top_selling_product.sh_tsp_update_top_selling_products
+msgid "Update Top Selling Products"
+msgstr "Actualizar Productos más Vendidos"
+
+#. module: sh_top_selling_product
+#: model_terms:ir.ui.view,arch_db:sh_top_selling_product.xls_report_view
+msgid "Xls Report"
+msgstr "xls Informe"
+
+#. module: sh_top_selling_product
+#: code:addons/sh_top_selling_product/wizard/top_selling_wizard.py:0
+#, python-format
+msgid "compare from date must be less than compare to date."
+msgstr "comparar desde la fecha debe ser inferior a comparar hasta la fecha."
+
+#. module: sh_top_selling_product
+#: code:addons/sh_top_selling_product/wizard/top_selling_wizard.py:0
+#, python-format
+msgid "from date must be less than to date."
+msgstr "a partir de la fecha debe ser inferior a la fecha."
+
+#. module: sh_top_selling_product
+#: model:ir.model,name:sh_top_selling_product.model_report_sh_top_selling_product_sh_top_selling_product_doc
+msgid "top selling product report abstract model"
+msgstr "informe de la parte superior del producto vendido modelo abstracto"

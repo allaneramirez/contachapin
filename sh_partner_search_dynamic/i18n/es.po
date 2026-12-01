@@ -1,0 +1,59 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sh_partner_search_dynamic
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.1alpha1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-10-21 12:58+0000\n"
+"PO-Revision-Date: 2020-10-21 12:58+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sh_partner_search_dynamic
+#: model:ir.model,name:sh_partner_search_dynamic.model_res_company
+msgid "Companies"
+msgstr "Compañías"
+
+#. module: sh_partner_search_dynamic
+#: model:ir.model,name:sh_partner_search_dynamic.model_res_config_settings
+msgid "Config Settings"
+msgstr "Ajustes de configuración"
+
+#. module: sh_partner_search_dynamic
+#: model:ir.model,name:sh_partner_search_dynamic.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: sh_partner_search_dynamic
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_company__display_name
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: sh_partner_search_dynamic
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_company__id
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_partner__id
+msgid "ID"
+msgstr "CARNÉ DE IDENTIDAD"
+
+#. module: sh_partner_search_dynamic
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_company____last_update
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_config_settings____last_update
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_partner____last_update
+msgid "Last Modified on"
+msgstr "Última modificación el"
+
+#. module: sh_partner_search_dynamic
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_company__partner_dynamic_fields
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_config_settings__partner_dynamic_fields
+#: model:ir.model.fields,field_description:sh_partner_search_dynamic.field_res_config_settings__payment_ids
+msgid "Res Partner Fields"
+msgstr "Campos de socios de Res"

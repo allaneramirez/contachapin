@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_voucher_document">
+        <t t-call="print_voucher.external_layout">
+            <t t-foreach="docs" t-as="o">
+                <div class="page">
+                    <t t-if="o.payment_type == 'inbound' ">
+                        <div style="text-align:center;">
+                            <p><b>COMPROBANTE DE RECIBO</b></p>
+                        </div>
+                    </t>
+                    <t t-if="o.payment_type == 'outbound' ">
+                        <div style="text-align:center;">
+                            <p><b>COMPROBANTE DE PAGO</b></p>
+                        </div>
+                    </t><br/><br/>
+                    <div class="row">
+                        <div class="col-xs-6">
+                            <div style="text-align:left;">
+                                <t t-if="o.amount">Monto : <span t-field="o.amount" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></t>
+                            </div>
+                        </div>
+                        <div class="col-xs-6" >
+                            <div style="padding-left:700px;">
+                                <t t-if="o.name">No : <span t-field="o.name"/></t>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-12 ">
+                            <div style=" padding-left:700px; padding-top:2px;" >
+                                <t t-if="o.date">Fecha : <span t-field="o.date"/></t>
+                            </div>
+                        </div>
+                    </div><br/>
+                    <t t-if="o.payment_type == 'inbound' ">
+                        <div id="val"  style="margin-bottom: 0px ! important;padding-left: 170px;height: 0px;">
+                            <t t-if="o.partner_id">
+                                <span t-field="o.partner_id"/>
+                            </t>
+                        </div>
+                        <div  id="label" style="margin-top: 0px;">Recibido del sr. / sra:</div>
+                        <p id="dots" style="padding-left: 150px;margin-top: -15px;">
+................................................................................................................................................................................
+                        </p>
+                        </t>
+                    <t t-if="o.payment_type == 'outbound' ">
+                        <div id="val"  style="margin-bottom: 0px ! important;padding-left: 300px;height: 0px;">
+                            <t t-if="o.partner_id">
+                                <span t-field="o.partner_id"/>
+                            </t>
+                        </div>
+                        <div  id="label" style="margin-top: 0px;">Paid to</div>
+                        <p id="dots" style="padding-left: 50px;margin-top: -15px;">
+              ...........................................................................................................................................................................................................
+                        </p>
+                    </t>
+                    <div id="val"  style="margin-bottom: 0px ! important;padding-left: 125px;height: 0px;">
+                        <t t-if="o.amount">
+                            <span t-field="o.words_amount"/>
+                        </t>
+                    </div>
+                    <div  id="label" style="margin-top: 0px;">La Suma De:</div>
+                    <p id="dots" style="padding-left: 110px;margin-top: -15px;">
+             ........................................................................................................................................................................................................
+                    </p>
+                    <div id="val"  style="margin-bottom: 0px ! important;padding-left: 140px;height: 0px;">
+                        <t t-if="o.ref">
+                            <span t-field="o.ref"/>
+                        </t>
+                    </div>
+                    <div  id="label" style="margin-top: 0px;">En Concepto De:</div>
+                    <p id="dots" style="padding-left:130px;margin-top: -15px;">
+               ............................................................................................................................................................................................................
+                    </p><br/><br/><br/><br/>
+                    <table style="width:100%; table-layout:fixed;">
+                        <tr>
+                            <td style=" width:30%; text-align:center;"><span t-field="o.create_uid"/></td>
+                            <td style=" width:30%; text-align:center;">...............................</td>
+                            <td style=" width:30%; text-align:center;">............................... </td>
+                        </tr>
+                        <tr>
+                            <td style=" width:30%; text-align:center;">Emitido Por</td>
+                            <td style=" width:30%; text-align:center;">Responsable</td>
+                            <td style=" width:30%; text-align:center;">Firma del receptor </td>
+                        </tr>
+                    </table>
+                    <t t-call="print_voucher.report_footer_custom" /><br/><br/>
+                    <div id="breaker" style="margin-bottom:3px;margin-top:10px">
+                        <div id="dots" style="padding-left: 13px;margin-top: -25px;color:#898b8f;">
+                        .............................................................................................................................................................................................................
+                        </div>
+                    </div><br/><br/><br/>
+                    <div id="watermark" >
+                        <p style="position:absolute;padding-left:225px;padding-right:100px;padding-top:150px;color:lightgrey;font-size:80px;transform:rotate(15deg);-webkit-transform:rotate(340deg);">Contabilidad</p>
+                    </div>
+                    <div id="container" style="position:relative;">
+                        <div class="row" style="padding-bottom:10px">
+                            <div class="col-sm-12">
+                                <t t-call="print_voucher.report_header_custom"/>
+                                <div class="header"></div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <t t-if="o.payment_type == 'inbound'">
+                                    <div colspan="3" style="padding-left:350px">
+                                        <p style="padding-top:2%"><b>COMPROBANTE DE RECIBO</b></p>
+                                    </div><br/><br/>
+                                </t>
+                                <t t-if="o.payment_type == 'outbound'">
+                                    <div colspan="3" style="padding-left:350px">
+                                        <p style="padding-top:2%"><b>COMPROBANTE DE PAGO</b></p>
+                                    </div><br/><br/>
+                                </t>
+                            </div>
+                        </div>
+                            <div class="row" >
+                                <div class="col-xs-6">
+                                    <div style="text-align:left;">
+                                        <t t-if="o.amount">Monto : <span t-field="o.amount" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/></t>
+                                    </div>
+                                </div>
+                                <div class="col-xs-6" >
+                                    <div style="padding-left:700px;">
+                                        <t t-if="o.name">No : <span t-field="o.name"/></t>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-xs-12 ">
+                                    <div style=" padding-left:700px; padding-top:2px;" >
+                                        <t t-if="o.date">Fecha : <span t-field="o.date"/></t>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <div id="data" style="margin-top:3%;">
+                                <t t-if="o.payment_type == 'inbound' ">
+                        <div id="val"  style="margin-bottom: 0px ! important;padding-left: 170px;height: 0px;">
+                            <t t-if="o.partner_id">
+                                <span t-field="o.partner_id"/>
+                            </t>
+                        </div>
+                        <div  id="label" style="margin-top: 0px;">Recibido del sr. / sra:</div>
+                        <p id="dots" style="padding-left: 150px;margin-top: -15px;">
+................................................................................................................................................................................
+                        </p>
+                        </t>
+                                
+                                <t t-if="o.payment_type == 'outbound' ">
+                                    <div id="val"  style="margin-bottom: 0px ! important;padding-left: 58px;height: 0px;">
+                                        <t t-if="o.partner_id"><span t-field="o.partner_id"/></t>
+                                    </div>
+                                    <div  id="label" style="margin-top: 0px;">Pagado A:</div>
+                                    <p id="dots" style="padding-left: 50px;margin-top: -15px;">
+                                ...........................................................................................................................................................................................................
+                                    </p>
+                                </t>
+                                
+                                <div id="val"  style="margin-bottom: 0px ! important;padding-left: 125px;height: 0px;">
+                                    <t t-if="o.amount"><span t-field="o.words_amount"></span></t>
+                                </div>
+                                <div  id="label" style="margin-top: 0px;">La Suma De</div>
+                                <p id="dots" style="padding-left: 110px;margin-top: -15px;">
+                                .......................................................................................................................................................................................................
+                                </p>
+                                <div id="val"  style="margin-bottom: 0px ! important;padding-left: 140px;height: 0px;">
+                                    <t t-if="o.ref"><span t-field="o.ref"/></t>
+                                </div>
+                                <div  id="label" style="margin-top: 0px;">En Concepto De:</div>
+                                <p id="dots" style="padding-left:130px;margin-top: -15px;">
+                                ...........................................................................................................................................................................................................
+                                </p><br/><br/><br/><br/>
+                                <table style="width:100%; table-layout:fixed;">
+                                    <tr>
+                                        <td style=" width:30%; text-align:center;"><span t-field="o.create_uid"/></td>
+                                        <td style=" width:30%; text-align:center;">...............................</td>
+                                        <td style=" width:30%; text-align:center;">............................... </td>
+                                    </tr>
+                                    <tr>
+                                        <td style=" width:30%; text-align:center;">Emitido por</td>
+                                        <td style=" width:30%; text-align:center;">Responsable</td>
+                                        <td style=" width:30%; text-align:center;">Firma del Receptor </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+    </template>
+
+
+    <template id="report_voucher">
+	    <t t-call="web.html_container">
+	        <t t-foreach="docs" t-as="doc">
+	            <t t-call="print_voucher.report_voucher_document"/>
+	        </t>
+	    </t>
+	</template>
+</odoo>
